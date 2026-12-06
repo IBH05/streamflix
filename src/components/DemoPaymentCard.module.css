@@ -1,0 +1,143 @@
+.scene {
+  width: min(100%, 23rem);
+  margin-inline: auto;
+  aspect-ratio: 1.586;
+  perspective: 75rem;
+  container-type: inline-size;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 600ms cubic-bezier(0.22, 0.75, 0.25, 1);
+}
+
+.layout:has(.securityField:focus) .card {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 22%);
+  border-radius: 1rem;
+  padding: 6cqi;
+  backface-visibility: hidden;
+  box-shadow: 0 0.8rem 2.4rem rgb(0 0 0 / 45%);
+}
+
+.front {
+  justify-content: space-between;
+  background:
+    repeating-linear-gradient(125deg, transparent 0 28px, rgb(255 255 255 / 5%) 29px, transparent 31px),
+    linear-gradient(132deg, #43141b 0%, #1d1216 44%, #101013 75%, #34151d);
+}
+
+.scene[data-method='debit'] .front {
+  background:
+    repeating-linear-gradient(125deg, transparent 0 28px, rgb(255 255 255 / 5%) 29px, transparent 31px),
+    linear-gradient(132deg, #333944 0%, #17191f 44%, #101013 75%, #30333c);
+}
+
+.brand,
+.details {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.brand {
+  align-items: center;
+  font: 800 clamp(0.7rem, 4cqi, 0.95rem) Outfit, sans-serif;
+  letter-spacing: 0.035em;
+}
+
+.brand span:first-child {
+  color: #f16a73;
+}
+
+.brand span:last-child {
+  color: rgb(255 255 255 / 75%);
+}
+
+.chip {
+  width: 11cqi;
+  aspect-ratio: 1.3;
+  border: 1px solid #a68e66;
+  border-radius: 0.25rem;
+  background:
+    linear-gradient(transparent 45%, #82694e 46% 54%, transparent 55%),
+    linear-gradient(90deg, transparent 32%, #82694e 33% 37%, transparent 38% 62%, #82694e 63% 67%, transparent 68%),
+    linear-gradient(135deg, #e0cfab, #a98a5d);
+}
+
+.number {
+  white-space: nowrap;
+  font: 650 6.1cqi ui-monospace, monospace;
+  letter-spacing: 0.02em;
+}
+
+.details {
+  align-items: flex-end;
+  font-size: clamp(0.65rem, 3.5cqi, 0.85rem);
+  font-weight: 600;
+}
+
+.label {
+  color: rgb(255 255 255 / 68%);
+  font-size: clamp(0.55rem, 2.75cqi, 0.68rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.back {
+  transform: rotateY(180deg);
+  background: linear-gradient(138deg, #35171d, #181217 62%, #101013);
+}
+
+.stripe {
+  height: 9cqi;
+  flex-shrink: 0;
+  margin: 1cqi -6cqi 6cqi;
+  background: #0a0a0c;
+  box-shadow: inset 0 1px rgb(255 255 255 / 8%);
+}
+
+.signature {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  color: white;
+}
+
+.signature span:last-child {
+  display: grid;
+  min-width: 8ch;
+  min-height: 2rem;
+  place-items: center;
+  border-radius: 0.3rem;
+  background: #e1dce0;
+  color: #251a1e;
+  font: 700 0.9rem ui-monospace, monospace;
+  letter-spacing: 0.14em;
+}
+
+.backBrand {
+  align-self: flex-end;
+  margin-top: auto;
+  color: #f6888f;
+  font: 750 clamp(0.65rem, 3.25cqi, 0.85rem) Outfit, sans-serif;
+  letter-spacing: 0.08em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}

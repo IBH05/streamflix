@@ -11,15 +11,36 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+html { color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 5rem; }
 body { margin: 0; min-width: 320px; background: #0e0e0e; overflow-x: hidden; overscroll-behavior: none; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
 
 h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
 
+.navbar-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -1.5rem;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgb(8 8 8 / .96), rgb(8 8 8 / var(--navbar-opacity, .82)) calc(100% - 1.5rem), transparent);
+}
+
+.navbar-surface[data-solid='true'] { --navbar-opacity: .97; }
+
 .scrollbar-hide::-webkit-scrollbar { display: none; }
 .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+html, .soft-scrollbar { scrollbar-width: thin; scrollbar-color: #505050 transparent; }
+.soft-scrollbar:hover { scrollbar-color: #696969 transparent; }
+
+@supports not (scrollbar-width: thin) {
+  html::-webkit-scrollbar, .soft-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+  html::-webkit-scrollbar-track, .soft-scrollbar::-webkit-scrollbar-track { background: transparent; }
+  html::-webkit-scrollbar-thumb, .soft-scrollbar::-webkit-scrollbar-thumb { background: #505050; border-radius: 999px; }
+  html::-webkit-scrollbar-button, .soft-scrollbar::-webkit-scrollbar-button { display: none; }
+}
 
 @keyframes fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes scale-in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }

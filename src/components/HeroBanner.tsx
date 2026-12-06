@@ -29,6 +29,7 @@ export function HeroBanner({
 }: HeroBannerProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
+  const localTrailer = movie.trailerUrl;
   const [showFavoriteConfirmation, setShowFavoriteConfirmation] = useState(false);
   const favoriteConfirmationVisible = showFavoriteConfirmation && isFavorite;
 
@@ -53,7 +54,7 @@ export function HeroBanner({
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || !movie.trailerUrl) return;
+    if (!video || !localTrailer) return;
     let cancelled = false;
     setPlaying(false);
     if (paused) {
@@ -77,7 +78,7 @@ export function HeroBanner({
       window.clearTimeout(timer);
       video.pause();
     };
-  }, [movie.trailerUrl, paused]);
+  }, [localTrailer, paused]);
 
   const toggleAudio = () => {
     const video = videoRef.current;
@@ -101,10 +102,10 @@ export function HeroBanner({
         }}
       />
 
-      {movie.trailerUrl && <div className="pointer-events-none absolute inset-x-0 bottom-0 top-16 overflow-hidden" style={trailerStyle}><video
-        key={movie.trailerUrl}
+      {localTrailer && <div className="pointer-events-none absolute inset-x-0 bottom-0 top-16 overflow-hidden" style={trailerStyle}><video
+        key={localTrailer}
         ref={videoRef}
-        src={`${encodeURI(movie.trailerUrl)}#t=${movie.trailerStartSeconds ?? 0}`}
+        src={`${encodeURI(localTrailer)}#t=${movie.trailerStartSeconds ?? 0}`}
         muted={muted}
         playsInline
         preload="metadata"
@@ -120,7 +121,7 @@ export function HeroBanner({
 
       <div className={`pointer-events-none absolute inset-0 w-full bg-gradient-to-r transition-opacity duration-1000 md:w-3/4 ${playing ? 'from-surface/80 via-surface/30 to-transparent' : 'from-surface via-surface/75 to-transparent'}`} />
 
-      {movie.trailerUrl && <button
+      {localTrailer && <button
         type="button"
         onClick={toggleAudio}
         aria-label={muted ? 'Activar audio del tráiler' : 'Silenciar tráiler'}
@@ -218,10 +219,10 @@ export function HeroBanner({
         </div>
 
       </div>
-        <div className="absolute left-4 top-24 z-10 flex max-w-[calc(100%-6rem)] items-center gap-2 text-left text-xs text-gray-400 md:left-12">
+      {localTrailer && <div className="absolute left-4 top-24 z-10 flex max-w-[calc(100%-6rem)] items-center gap-2 text-left text-xs text-gray-400 md:left-12">
           <Volume2 size={17} className="shrink-0" aria-hidden="true" />
           Incluye audio y subtítulos en español
-        </div>
+        </div>}
     </section>
   );
 }

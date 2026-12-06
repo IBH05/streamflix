@@ -7,14 +7,15 @@ interface RankedRowProps {
   title: string;
   movies: Movie[];
   onMoreInfo: (movie: Movie) => void;
+  id?: string;
 }
 
-export function RankedRow({ title, movies, onMoreInfo }: RankedRowProps) {
+export function RankedRow({ title, movies, onMoreInfo, id }: RankedRowProps) {
   const rowId = useId();
   const { rowRef, canPrevious, canNext, scroll } = useCarousel(movies.length);
 
   return (
-    <section aria-label={title} className="flex min-w-0 flex-col gap-3">
+    <section id={id} aria-label={title} className="flex min-w-0 flex-col gap-3">
       <div className="flex items-center justify-between gap-3">
         <h2 className="min-w-0 font-heading text-lg font-bold tracking-tight text-white md:text-2xl">{title}</h2>
         <CarouselControls title={title} controls={rowId} canPrevious={canPrevious} canNext={canNext} onScroll={scroll} />
@@ -28,7 +29,7 @@ export function RankedRow({ title, movies, onMoreInfo }: RankedRowProps) {
               <img src={movie.thumbnailUrl} alt={movie.title} loading="lazy" className="h-full w-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
               <span className="absolute right-2 top-2 rounded-full bg-primary px-2 py-0.5 font-heading text-[10px] font-extrabold uppercase text-white">Top 10</span>
-              <div className="absolute bottom-3 left-3 right-3"><p className="truncate font-heading text-sm font-bold text-white">{movie.title}</p><span className="text-xs font-semibold text-accent">{movie.matchRate}% Coincidencia</span></div>
+              <div className="absolute bottom-3 left-3 right-3"><p className="truncate font-heading text-sm font-bold text-white">{movie.title}</p><span className="text-xs font-semibold text-accent">{movie.voteAverage !== undefined && movie.tmdbId ? `TMDB · ${movie.voteAverage.toFixed(1)}/10` : `${movie.matchRate}% Coincidencia`}</span></div>
             </div>
           </button>
         ))}
