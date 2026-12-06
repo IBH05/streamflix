@@ -35,6 +35,8 @@ Consulta las [fuentes y convenciones del catálogo](docs/series-catalog.md).
 
 ## Desarrollo
 
+Si descargaste el proyecto y es tu primera instalación, consulta la [guía paso a paso](INSTALACION.md).
+
 Requiere Node.js 22 o superior, npm y un servidor PostgreSQL en ejecución.
 
 ```bash
