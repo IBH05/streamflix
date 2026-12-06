@@ -12,6 +12,8 @@ interface MovieDetailsModalProps {
   movie: Movie | null;
   loading: boolean;
   useTmdb: boolean;
+  kidsProfile: boolean;
+  tmdbEnabled: boolean;
   onClose: () => void;
   onPlay: (movie: Movie, episode?: EpisodeSelection) => void;
   isFavorite: boolean;
@@ -23,12 +25,14 @@ interface MovieDetailsModalProps {
   onBuy: (movie: Movie) => void;
 }
 
-export function MovieDetailsModal({ title, movie, loading, useTmdb, onClose, onPlay, isFavorite, onToggleFavorite, purchased, cinemaAccess, canBuy, individualPrice, onBuy }: MovieDetailsModalProps) {
+export function MovieDetailsModal({ title, movie, loading, useTmdb, kidsProfile, tmdbEnabled, onClose, onPlay, isFavorite, onToggleFavorite, purchased, cinemaAccess, canBuy, individualPrice, onBuy }: MovieDetailsModalProps) {
   const [selection, setSelection] = useState<EpisodeSelection>({ season: 1, episode: 1 });
   const [pastPreview, setPastPreview] = useState(false);
   const preview = useRef<HTMLDivElement>(null);
   const seasons = movie?.type === 'series' ? movie.seasons : undefined;
-  const localEpisodes = !useTmdb && seasons?.length;
+  const episodeSource = movie?.tmdbId && (useTmdb || (kidsProfile && tmdbEnabled))
+    ? (kidsProfile ? movie.id : movie.tmdbId) : undefined;
+  const localEpisodes = !episodeSource && !useTmdb && seasons?.length;
   const external = movie?.source === 'tmdb';
   const tmdbRating = external || (movie?.voteAverage !== undefined && !movie.matchRate);
   useEffect(() => { setSelection({ season: movie?.seasons?.[0]?.number ?? 1, episode: 1 }); }, [movie?.id]);
@@ -52,7 +56,7 @@ export function MovieDetailsModal({ title, movie, loading, useTmdb, onClose, onP
         setPastPreview(Boolean(preview.current && event.currentTarget.scrollTop >= preview.current.offsetHeight));
       }}>
       {movie ? <>
-      <div ref={preview}><DetailsTrailer key={movie.id} movie={movie} /></div>
+      <div ref={preview}><DetailsTrailer key={movie.id} movie={movie} kidsProfile={kidsProfile} /></div>
       <div className="bg-gradient-to-b from-[#101010] to-[#151515] px-4 pt-2 sm:px-6 md:px-8">
         <h2 className="mb-3 break-words font-outfit text-2xl font-black sm:mb-4 sm:text-4xl">{movie.title}</h2>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
@@ -70,13 +74,14 @@ export function MovieDetailsModal({ title, movie, loading, useTmdb, onClose, onP
       </div>
       <div className="grid gap-6 p-4 sm:p-6 md:grid-cols-[1.5fr_1fr] md:p-8">
         <div><div className="mb-4 flex flex-wrap items-center gap-3 text-xs">
-          {tmdbRating ? <span>TMDB{movie.voteAverage !== undefined && ` · ${movie.voteAverage.toFixed(1)}/10`}</span> : <><span className="font-bold text-emerald-400">{movie.matchRate}% Coincidencia</span><span className="rounded border border-neutral-600 px-2 py-0.5">{movie.rating}</span></>}
+          {tmdbRating ? <span>TMDB{movie.voteAverage !== undefined && ` · ${movie.voteAverage.toFixed(1)}/10`}</span> : <span className="font-bold text-emerald-400">{movie.matchRate}% Coincidencia</span>}
+          {(!tmdbRating || movie.rating !== 'Sin clasificar') && <span className="rounded border border-neutral-600 px-2 py-0.5">{movie.rating}</span>}
           {movie.year > 0 && <span className="text-neutral-400">{movie.year}</span>}
           {movie.durationOrSeasons && <span className="text-neutral-400">{movie.durationOrSeasons}</span>}
         </div><p className="text-sm leading-7 text-neutral-300">{movie.description}</p></div>
         <div className="space-y-3 border-l border-white/10 pl-5 text-xs text-neutral-300">
           {!movie.castMembers?.length && movie.cast.length > 0 && <p><span className="text-neutral-500">Reparto: </span>{movie.cast.join(', ')}</p>}
-          {movie.director && <p><span className="text-neutral-500">{external && movie.type === 'series' ? 'Creación: ' : 'Dirección: '}</span>{movie.director}</p>}
+          {movie.director && <p><span className="text-neutral-500">{(external || movie.tmdbId) && movie.type === 'series' ? 'Creación: ' : 'Dirección: '}</span>{movie.director}</p>}
           {movie.genres.length > 0 && <p><span className="text-neutral-500">Géneros: </span>{movie.genres.join(', ')}</p>}
         </div>
       </div>
@@ -93,8 +98,8 @@ export function MovieDetailsModal({ title, movie, loading, useTmdb, onClose, onP
         </ul>
       </section>}
       {movie.tmdbId && <WatchProviders movie={movie} />}
-      {seasons && Boolean(localEpisodes) && <SeriesEpisodes seasons={seasons} selection={selection} onChange={setSelection} />}
-      {seasons && seasons.length > 0 && movie.tmdbId ? <TmdbEpisodes id={movie.tmdbId} seasons={seasons} /> : useTmdb && movie.type === 'series' && <p className="mx-4 mb-6 text-sm text-neutral-400 sm:mx-6 md:mx-8">Temporadas de TMDB no disponibles.</p>}
+      {seasons && Boolean(localEpisodes) && <SeriesEpisodes seasons={seasons} canPlay={Boolean(movie.trailerUrl || movie.youtubeTrailer)} selection={selection} onChange={setSelection} />}
+      {movie.type === 'series' && (seasons?.length && episodeSource ? <TmdbEpisodes id={episodeSource} seasons={seasons} /> : useTmdb && <p className="mx-4 mb-6 text-sm text-neutral-400 sm:mx-6 md:mx-8">Temporadas de TMDB no disponibles.</p>)}
       </> : <p role={loading ? 'status' : 'alert'} className="p-8 pr-16">{loading ? 'Cargando ficha…' : 'No se pudo cargar la ficha.'}</p>}
       </div>
     </div>

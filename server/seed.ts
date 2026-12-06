@@ -8,16 +8,21 @@ import type { Movie } from '../src/types/movie';
 const sectionIds = ['colecciones', 'peliculas', 'series'];
 const featuredIds = [HERO_MOVIE.id, 'dahmer', 'spider-man-un-nuevo-dia'];
 const imported: { movies: Movie[]; cinema: Movie[]; series: Movie[]; anime: Movie[] } = JSON.parse(await readFile(new URL('../db/tmdb-catalog.json', import.meta.url), 'utf8'));
+const family: { movies: Movie[]; series: Movie[] } = JSON.parse(await readFile(new URL('../db/kids-catalog.json', import.meta.url), 'utf8'));
+const familyIds = new Set([...family.movies, ...family.series].map(({ id }) => id));
+const otherTitles = (movies: Movie[]) => movies.filter(({ id }) => !familyIds.has(id));
 const importedTitles = (movies: Movie[], sectionId: string) => movies.map(({ id, source, ...movie }) => ({
   movie: { ...movie, id: id.replace('tmdb-movie-', 'pelicula-').replace('tmdb-tv-', 'serie-'), tmdbId: id }, sectionId,
 }));
 const titles = [
   { movie: HERO_MOVIE, sectionId: null },
   ...CATALOG.flatMap((section, index) => section.movies.map((movie) => ({ movie, sectionId: sectionIds[index] }))),
-  ...importedTitles(imported.movies, 'peliculas'),
-  ...importedTitles(imported.cinema, 'cine'),
-  ...importedTitles(imported.series, 'series'),
-  ...importedTitles(imported.anime, 'anime'),
+  ...importedTitles(otherTitles(imported.movies), 'peliculas'),
+  ...importedTitles(otherTitles(imported.cinema), 'cine'),
+  ...importedTitles(otherTitles(imported.series), 'series'),
+  ...importedTitles(otherTitles(imported.anime), 'anime'),
+  ...importedTitles(family.movies, 'peliculas'),
+  ...importedTitles(family.series, 'series'),
 ];
 
 const pool = createPool();

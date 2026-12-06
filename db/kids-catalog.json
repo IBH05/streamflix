@@ -1,0 +1,3437 @@
+{
+  "checkedOn": "2026-12-06",
+  "movies": [
+    {
+      "id": "tmdb-movie-862",
+      "title": "Toy Story",
+      "type": "movie",
+      "description": "Un muñeco vaquero se siente profundamente amenazado y celoso cuando una nueva figura del hombre del espacio lo suplanta como juguete principal en el cuarto de un niño.",
+      "year": 1995,
+      "releaseDate": "1995-11-22",
+      "rating": "AA",
+      "durationOrSeasons": "81 min",
+      "matchRate": 0,
+      "voteAverage": 7.99,
+      "qualityBadges": [],
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Animación",
+        "Aventura"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Don Rickles",
+        "Jim Varney",
+        "Wallace Shawn"
+      ],
+      "director": "John Lasseter",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "castMembers": [
+        {
+          "id": 31,
+          "name": "Tom Hanks",
+          "character": "Woody (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+        },
+        {
+          "id": 12898,
+          "name": "Tim Allen",
+          "character": "Buzz Lightyear (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+        },
+        {
+          "id": 7167,
+          "name": "Don Rickles",
+          "character": "Mr. Potato Head (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/iGMOVxIQoTPepRvqSCtRulfpx7u.jpg"
+        },
+        {
+          "id": 12899,
+          "name": "Jim Varney",
+          "character": "Slinky Dog (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zvBFmvKUrPvE6FW35O3RP4i1ZPp.jpg"
+        },
+        {
+          "id": 12900,
+          "name": "Wallace Shawn",
+          "character": "Rex (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wVaM1WlFKDce4esThwL4XtNLhOe.jpg"
+        },
+        {
+          "id": 7907,
+          "name": "John Ratzenberger",
+          "character": "Hamm (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+        },
+        {
+          "id": 8873,
+          "name": "Annie Potts",
+          "character": "Bo Peep (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg"
+        },
+        {
+          "id": 1116442,
+          "name": "John Morris",
+          "character": "Andy (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lSdNMhN3DoXEQJ37IeOD5mTMUQK.jpg"
+        },
+        {
+          "id": 12901,
+          "name": "Erik von Detten",
+          "character": "Sid (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/v0ruIqUUZqXRWTsuui5irfsHMJe.jpg"
+        },
+        {
+          "id": 12133,
+          "name": "Laurie Metcalf",
+          "character": "Mrs. Davis (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ypAppMZ1Q99cBjtX4BAnZmWjVXe.jpg"
+        },
+        {
+          "id": 8655,
+          "name": "R. Lee Ermey",
+          "character": "Sergeant (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aXFJlEGHlQT7bwxkKwq6Sx7PeEp.jpg"
+        },
+        {
+          "id": 12903,
+          "name": "Sarah Rayne",
+          "character": "Hannah (voice)",
+          "imageUrl": ""
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "CxwTLktovTU",
+        "name": "Toy Story | Original Trailer | Disney+"
+      }
+    },
+    {
+      "id": "tmdb-movie-12",
+      "title": "Buscando a Nemo",
+      "type": "movie",
+      "description": "El pececillo Nemo, que es hijo único, es muy querido y protegido por su padre. Pero después de ser capturado en un arrecife australiano va a parar a la pecera de la oficina de un dentista de Sidney, su tímido padre emprenderá una peligrosa aventura para rescatarlo.",
+      "year": 2003,
+      "releaseDate": "2003-05-30",
+      "rating": "AA",
+      "durationOrSeasons": "100 min",
+      "matchRate": 0,
+      "voteAverage": 7.8,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura"
+      ],
+      "cast": [
+        "Albert Brooks",
+        "Ellen DeGeneres",
+        "Alexander Gould",
+        "Willem Dafoe",
+        "Geoffrey Rush"
+      ],
+      "director": "Andrew Stanton",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "castMembers": [
+        {
+          "id": 13,
+          "name": "Albert Brooks",
+          "character": "Marlin (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8iDSGu5l93N7benjf6b3AysBore.jpg"
+        },
+        {
+          "id": 14,
+          "name": "Ellen DeGeneres",
+          "character": "Dory (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/z8IEEid4z63CBlJtxrTKEfsW7NA.jpg"
+        },
+        {
+          "id": 12,
+          "name": "Alexander Gould",
+          "character": "Nemo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zzfj8LHhSiRntnyThvOBirEEmII.jpg"
+        },
+        {
+          "id": 5293,
+          "name": "Willem Dafoe",
+          "character": "Gill (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        },
+        {
+          "id": 118,
+          "name": "Geoffrey Rush",
+          "character": "Nigel (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/npXFjaFQzBNroCEPllGPTZ5IisA.jpg"
+        },
+        {
+          "id": 18,
+          "name": "Brad Garrett",
+          "character": "Bloat (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/813ffbpoaoaJRdoe1yrbivboWKp.jpg"
+        },
+        {
+          "id": 19,
+          "name": "Allison Janney",
+          "character": "Peach (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
+        },
+        {
+          "id": 6168,
+          "name": "Austin Pendleton",
+          "character": "Gurgle (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nrXfqtXDDYzSFNLPQnfLkus4I7s.jpg"
+        },
+        {
+          "id": 17401,
+          "name": "Stephen Root",
+          "character": "Bubbles (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+        },
+        {
+          "id": 14723,
+          "name": "Vicki Lewis",
+          "character": "Deb / Flo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dwTjtleLh1uu8n9AvUCv0n3mi2R.jpg"
+        },
+        {
+          "id": 7911,
+          "name": "Joe Ranft",
+          "character": "Jacques (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/f1BoWC2JbCcfP1e5hKfGsxkHzVU.jpg"
+        },
+        {
+          "id": 7,
+          "name": "Andrew Stanton",
+          "character": "Crush (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "ABDiB48VPJc",
+        "name": "Disney Pixar España | Tráiler Buscando a Nemo 3D"
+      }
+    },
+    {
+      "id": "tmdb-movie-585",
+      "title": "Monsters, Inc.",
+      "type": "movie",
+      "description": "Para alimentar la ciudad, los monstruos tienen que asustar a los niños para que griten. Sin embargo, los niños son tóxicos para los monstruos, y después de que un niño pasa, dos monstruos se dan cuenta de que las cosas pueden no ser lo que ellos piensan.",
+      "year": 2001,
+      "releaseDate": "2001-11-01",
+      "rating": "AA",
+      "durationOrSeasons": "92 min",
+      "matchRate": 0,
+      "voteAverage": 7.86,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "cast": [
+        "John Goodman",
+        "Billy Crystal",
+        "Mary Gibbs",
+        "Steve Buscemi",
+        "James Coburn"
+      ],
+      "director": "Pete Docter",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+      "castMembers": [
+        {
+          "id": 1230,
+          "name": "John Goodman",
+          "character": "Sullivan (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/yyYqoyKHO7hE1zpgEV2XlqYWcNV.jpg"
+        },
+        {
+          "id": 7904,
+          "name": "Billy Crystal",
+          "character": "Mike (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jfcCceTnP7rrHz1pSjCxiqRosw3.jpg"
+        },
+        {
+          "id": 7905,
+          "name": "Mary Gibbs",
+          "character": "Boo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nqYOXIaf8ztfacrludRtS1Bytzz.jpg"
+        },
+        {
+          "id": 884,
+          "name": "Steve Buscemi",
+          "character": "Randall (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
+        },
+        {
+          "id": 5563,
+          "name": "James Coburn",
+          "character": "Waternoose (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9GApjInyrVvjnTAr652C1aViPqZ.jpg"
+        },
+        {
+          "id": 7906,
+          "name": "Jennifer Tilly",
+          "character": "Celia (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9vYoYF385cVq9oDO3pDpXihP4vz.jpg"
+        },
+        {
+          "id": 10,
+          "name": "Bob Peterson",
+          "character": "Roz (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dJe3nTCIToebjj1WHFHP7LmZKyk.jpg"
+        },
+        {
+          "id": 7907,
+          "name": "John Ratzenberger",
+          "character": "Yeti (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+        },
+        {
+          "id": 7908,
+          "name": "Frank Oz",
+          "character": "Jeff Fungus (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/mb2JbT8s6LIgaxj6QTph0NW1pmI.jpg"
+        },
+        {
+          "id": 7884,
+          "name": "Daniel Gerson",
+          "character": "Needleman / Smitty (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/amOuK3ytWV7KXeWrpl9joCglRlF.jpg"
+        },
+        {
+          "id": 7909,
+          "name": "Steve Susskind",
+          "character": "Floor Manager (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/hQpXHaW5OnzFma8I3OkIvTbxpiS.jpg"
+        },
+        {
+          "id": 5149,
+          "name": "Bonnie Hunt",
+          "character": "Flint (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/tT9C6uLztgN8OxJULq6F9iEzqlA.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "FlsWu1vsO5Q",
+        "name": "Monstruos, S.A. 3D | Tráiler Oficial | Disney · Pixar Oficial"
+      }
+    },
+    {
+      "id": "tmdb-movie-10681",
+      "title": "WALL·E",
+      "type": "movie",
+      "description": "En un futuro lejano, un pequeño robot recolector de residuos se embarca inadvertidamente en un viaje espacial que decidirá en última instancia el destino de la humanidad.",
+      "year": 2008,
+      "releaseDate": "2008-06-26",
+      "rating": "AA",
+      "durationOrSeasons": "103 min",
+      "matchRate": 0,
+      "voteAverage": 8.13,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "cast": [
+        "Ben Burtt",
+        "Elissa Knight",
+        "Jeff Garlin",
+        "Fred Willard",
+        "John Ratzenberger"
+      ],
+      "director": "Andrew Stanton",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "castMembers": [
+        {
+          "id": 670,
+          "name": "Ben Burtt",
+          "character": "WALL·E / M-O (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/7asFDWjls2bYQSfXJf5StjXmlhI.jpg"
+        },
+        {
+          "id": 72754,
+          "name": "Elissa Knight",
+          "character": "EVE (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/exRLyaNaHcgawQA0DoBxo5IvdoI.jpg"
+        },
+        {
+          "id": 60074,
+          "name": "Jeff Garlin",
+          "character": "Captain (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8shJOwynglerVVxhOKbvDYTThBd.jpg"
+        },
+        {
+          "id": 20753,
+          "name": "Fred Willard",
+          "character": "Shelby Forthright, BnL CEO",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/AaHxpkee9nQfBpQeDyJLoPNtYR6.jpg"
+        },
+        {
+          "id": 7907,
+          "name": "John Ratzenberger",
+          "character": "John (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+        },
+        {
+          "id": 11074,
+          "name": "Kathy Najimy",
+          "character": "Mary (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nqbZF7Igr0SC8Xq8y0jwmx0mLDN.jpg"
+        },
+        {
+          "id": 10205,
+          "name": "Sigourney Weaver",
+          "character": "Ship's Computer (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+        },
+        {
+          "id": 24358,
+          "name": "Lori Alan",
+          "character": "Additional Voices (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cavATg4fX0zAl2MHwlt1IZei7EI.jpg"
+        },
+        {
+          "id": 78317,
+          "name": "Bob Bergen",
+          "character": "Additional Voices (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/soDD1xiV3zVQWOJzVdJwfgIqzfe.jpg"
+        },
+        {
+          "id": 167295,
+          "name": "John Cygan",
+          "character": "Additional Voices (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/sIcRLzUyeOL9ayYOUye3LFWkfuA.jpg"
+        },
+        {
+          "id": 12890,
+          "name": "Pete Docter",
+          "character": "Additional Voices (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vITDphkNpSn1LP5gUEheAnlclnl.jpg"
+        },
+        {
+          "id": 86006,
+          "name": "Paul Eiding",
+          "character": "Additional Voices (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3Gxs9fTnkQLFlmMHROlgiDJ4p10.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "geplBr2fcZc",
+        "name": "WALL•E  | Teaser Trailer | Official Disney Pixar UK"
+      }
+    },
+    {
+      "id": "tmdb-movie-2062",
+      "title": "Ratatouille",
+      "type": "movie",
+      "description": "Remy, una simpática rata, sueña en convertirse en un chef que pueda crear sus obras culinarias a su gusto. Pero cuando termina en la alcantarilla debajo de uno de los mejores restaurantes de París, el Roedor Gourmet, se encuentra en el lugar ideal para hacer realidad su sueño.",
+      "year": 2007,
+      "releaseDate": "2007-06-28",
+      "rating": "A",
+      "durationOrSeasons": "110 min",
+      "matchRate": 0,
+      "voteAverage": 7.851,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "cast": [
+        "Patton Oswalt",
+        "Lou Romano",
+        "Ian Holm",
+        "Brian Dennehy",
+        "Peter Sohn"
+      ],
+      "director": "Brad Bird",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "castMembers": [
+        {
+          "id": 10872,
+          "name": "Patton Oswalt",
+          "character": "Remy (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+        },
+        {
+          "id": 7962,
+          "name": "Lou Romano",
+          "character": "Linguini (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/1qOuqRzlp5BghzTkYSN3MsaEXgF.jpg"
+        },
+        {
+          "id": 65,
+          "name": "Ian Holm",
+          "character": "Skinner (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
+        },
+        {
+          "id": 6197,
+          "name": "Brian Dennehy",
+          "character": "Django (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cg7CwS1vMJXCzZ0FUm4RbrjAJ2t.jpg"
+        },
+        {
+          "id": 21198,
+          "name": "Peter Sohn",
+          "character": "Emile (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8cQGViF2lXlcsAIvFUMWboXYXIu.jpg"
+        },
+        {
+          "id": 11390,
+          "name": "Peter O'Toole",
+          "character": "Anton Ego (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/fElkV2pyiPfmvyhLUllKpyhG7L3.jpg"
+        },
+        {
+          "id": 18,
+          "name": "Brad Garrett",
+          "character": "Gusteau (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/813ffbpoaoaJRdoe1yrbivboWKp.jpg"
+        },
+        {
+          "id": 21197,
+          "name": "Janeane Garofalo",
+          "character": "Colette (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cdNooT0otUf5QVHDPm9bkGN7gNu.jpg"
+        },
+        {
+          "id": 21200,
+          "name": "Will Arnett",
+          "character": "Horst (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cXupYqk2ERP13XBkw816skYdVDO.jpg"
+        },
+        {
+          "id": 32536,
+          "name": "Julius Callahan",
+          "character": "Lalo / Francois (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ggEnMBpO6K77TgGiXYVQA32ksQ6.jpg"
+        },
+        {
+          "id": 1736,
+          "name": "James Remar",
+          "character": "Larousse (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/56LwfMaMge2LmWYI46O6R2Wm0YX.jpg"
+        },
+        {
+          "id": 7907,
+          "name": "John Ratzenberger",
+          "character": "Mustafa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "xdCCI63WMV0",
+        "name": "The Perfect Dish | Ratatouille Official Clip"
+      }
+    },
+    {
+      "id": "tmdb-movie-1022789",
+      "title": "IntensaMente 2",
+      "type": "movie",
+      "description": "Riley, ahora adolescente, enfrenta una reforma en la Central de sus emociones. Alegría, Tristeza, Ira, Miedo y Asco deben adaptarse a la llegada de nuevas emociones: Ansiedad, Vergüenza, Envidia y Ennui.",
+      "year": 2024,
+      "releaseDate": "2024-06-11",
+      "rating": "AA",
+      "durationOrSeasons": "97 min",
+      "matchRate": 0,
+      "voteAverage": 7.536,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": [
+        "Amy Poehler",
+        "Maya Hawke",
+        "Kensington Tallman",
+        "Liza Lapira",
+        "Tony Hale"
+      ],
+      "director": "Kelsey Mann",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "castMembers": [
+        {
+          "id": 56322,
+          "name": "Amy Poehler",
+          "character": "Joy (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rwmvRonpluV6dCPiQissYrchvSD.jpg"
+        },
+        {
+          "id": 1903874,
+          "name": "Maya Hawke",
+          "character": "Anxiety (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
+        },
+        {
+          "id": 3020876,
+          "name": "Kensington Tallman",
+          "character": "Riley (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aS3xM79dmg6bxw9uNqTxRdoze5H.jpg"
+        },
+        {
+          "id": 51998,
+          "name": "Liza Lapira",
+          "character": "Disgust (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/o3jvQAGWtxi5rEycslhC6CY8BWX.jpg"
+        },
+        {
+          "id": 25147,
+          "name": "Tony Hale",
+          "character": "Fear (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg"
+        },
+        {
+          "id": 59258,
+          "name": "Lewis Black",
+          "character": "Anger (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/f6660RU8eG10Rrk0Fnfih90b0ME.jpg"
+        },
+        {
+          "id": 169200,
+          "name": "Phyllis Smith",
+          "character": "Sadness (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/h9w9pQbiderRWAC2mi7spjzuIGz.jpg"
+        },
+        {
+          "id": 2195140,
+          "name": "Ayo Edebiri",
+          "character": "Envy (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
+        },
+        {
+          "id": 1469135,
+          "name": "Lilimar",
+          "character": "Valentina (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cRerzbUsq0TiWe6z0VGtLHz4JOa.jpg"
+        },
+        {
+          "id": 3264370,
+          "name": "Grace Lu",
+          "character": "Grace (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/uq7aFgt9CiYxGTjXsy3xsaXV4aq.jpg"
+        },
+        {
+          "id": 4578518,
+          "name": "Sumayyah Nuriddin-Green",
+          "character": "Bree (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9yTDK4xUSAsC5fVY2bvgCaTnZ7L.jpg"
+        },
+        {
+          "id": 586757,
+          "name": "Adèle Exarchopoulos",
+          "character": "Ennui (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/5I98lvcCH7T6KlTp9pqupMXa4Pi.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "9bol4Yyx9Gs",
+        "name": "IntensaMente 2 | Tráiler Final | Doblado"
+      }
+    },
+    {
+      "id": "tmdb-movie-508943",
+      "title": "Luca",
+      "type": "movie",
+      "description": "Un joven llamado Luca Paguro experimenta un verano inolvidable con su nuevo mejor amigo, Alberto Scorfano, en un hermoso pueblo al lado del mar en la Riviera, Italiana. Sin embargo, se verían amenazados si se revela su gran secreto: ambos son monstruos marinos.",
+      "year": 2021,
+      "releaseDate": "2021-06-17",
+      "rating": "A",
+      "durationOrSeasons": "95 min",
+      "matchRate": 0,
+      "voteAverage": 7.764,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Drama",
+        "Comedia"
+      ],
+      "cast": [
+        "Jacob Tremblay",
+        "Jack Dylan Grazer",
+        "Emma Berman",
+        "Saverio Raimondo",
+        "Maya Rudolph"
+      ],
+      "director": "Enrico Casarosa",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "castMembers": [
+        {
+          "id": 1277188,
+          "name": "Jacob Tremblay",
+          "character": "Luca Paguro (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
+        },
+        {
+          "id": 1774679,
+          "name": "Jack Dylan Grazer",
+          "character": "Alberto Scorfano (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wkLAOleFx9Pis97g6t3noJRhAwg.jpg"
+        },
+        {
+          "id": 2990400,
+          "name": "Emma Berman",
+          "character": "Giulia Marcovaldo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/beQlO4CISBThaTjjPQpufbAoyoW.jpg"
+        },
+        {
+          "id": 1874693,
+          "name": "Saverio Raimondo",
+          "character": "Ercole Visconti (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eGUEX5k06KDvM3ZN0L55haT54XO.jpg"
+        },
+        {
+          "id": 52792,
+          "name": "Maya Rudolph",
+          "character": "Daniela Paguro (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg"
+        },
+        {
+          "id": 2990412,
+          "name": "Marco Barricelli",
+          "character": "Massimo Marcovaldo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/apuu59ph3HXqTXtdXKqUzSHO2OE.jpg"
+        },
+        {
+          "id": 84407,
+          "name": "Jim Gaffigan",
+          "character": "Lorenzo Paguro (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dhguhHxIrb26jvPznBt8y25Fb2U.jpg"
+        },
+        {
+          "id": 21198,
+          "name": "Peter Sohn",
+          "character": "Ciccio (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8cQGViF2lXlcsAIvFUMWboXYXIu.jpg"
+        },
+        {
+          "id": 3129608,
+          "name": "Lorenzo Crisci",
+          "character": "Guido (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 7543,
+          "name": "Marina Massironi",
+          "character": "Signora Marsigliese (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ekKgiwlhYTJwVPtmgtZxQY4BgjG.jpg"
+        },
+        {
+          "id": 2077906,
+          "name": "Gino La Monica",
+          "character": "Tomasso (Old Fisherman) (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zeOI8QSq5hMcLR9ldWrOAr1mJho.jpg"
+        },
+        {
+          "id": 53931,
+          "name": "Sandy Martin",
+          "character": "Grandma Paguro (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eX337npL58ObgIQZkIRehLdlvsi.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "te3CYmRBUh0",
+        "name": "Luca de Disney y Pixar | Tráiler Doblado | Disney+"
+      }
+    },
+    {
+      "id": "tmdb-movie-568124",
+      "title": "Encanto",
+      "type": "movie",
+      "description": "Encanto relata la historia de una familia extraordinaria; los Madrigal, quienes viven escondidos en las montañas de Colombia, en una casa mágica, un pueblo vibrante y en un lugar maravilloso llamado Encanto. La magia del Encanto ha bendecido a cada niño de la familia con un don único, desde la superfuerza hasta el poder de sanar; a todos, excepto Mirabel, quien desea ser tan especial como el resto de su familia.  Pero cuando la magia que rodea al Encanto está en peligro, Mirabel decide que ella, la única Madrigal sin ningún tipo de don único, puede ser la única esperanza de su excepcional familia.",
+      "year": 2021,
+      "releaseDate": "2021-11-24",
+      "rating": "AA",
+      "durationOrSeasons": "102 min",
+      "matchRate": 0,
+      "voteAverage": 7.561,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "cast": [
+        "Stephanie Beatriz",
+        "María Cecilia Botero",
+        "John Leguizamo",
+        "Mauro Castillo",
+        "Jess Darrow"
+      ],
+      "director": "Byron Howard, Jared Bush",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",
+      "castMembers": [
+        {
+          "id": 968367,
+          "name": "Stephanie Beatriz",
+          "character": "Mirabel (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/7gNPOlsVIdg7QQOv1gRfHjv1Sdb.jpg"
+        },
+        {
+          "id": 2521631,
+          "name": "María Cecilia Botero",
+          "character": "Abuela Alma (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nH6eBBgv1PI9J6Ftkn01ny1TMt1.jpg"
+        },
+        {
+          "id": 5723,
+          "name": "John Leguizamo",
+          "character": "Bruno (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+        },
+        {
+          "id": 3150235,
+          "name": "Mauro Castillo",
+          "character": "Félix (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/qGNGBRyy9LumdFw32M7elnHP4IJ.jpg"
+        },
+        {
+          "id": 2489411,
+          "name": "Jess Darrow",
+          "character": "Luisa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rJojc1ZUasEnUxSk7lL42RxyQbP.jpg"
+        },
+        {
+          "id": 120557,
+          "name": "Angie Cepeda",
+          "character": "Julieta  (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/azShCjdzK93jcBBOJSs5lFUd7CH.jpg"
+        },
+        {
+          "id": 1489764,
+          "name": "Carolina Gaitán",
+          "character": "Pepa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/c7UPkmhIXYWmlqaQK250L8GTsPQ.jpg"
+        },
+        {
+          "id": 1010157,
+          "name": "Diane Guerrero",
+          "character": "Isabela (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/suyRRuMIjBdAzTxdFM7U9zHMPTv.jpg"
+        },
+        {
+          "id": 18975,
+          "name": "Wilmer Valderrama",
+          "character": "Agustín (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ApA03vxxobrGauXmQ3LpGM5EKjD.jpg"
+        },
+        {
+          "id": 1761634,
+          "name": "Rhenzy Feliz",
+          "character": "Camilo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/b2Ba7MLybozIRdvZquimRGOHE0V.jpg"
+        },
+        {
+          "id": 1969888,
+          "name": "Ravi Cabot-Conyers",
+          "character": "Antonio (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/uM5F2LcmFLJeMrguucByChufpbT.jpg"
+        },
+        {
+          "id": 3150233,
+          "name": "Adassa",
+          "character": "Dolores (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bQPhInWW1B81kpSpHGuJBCmSVV3.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "SAH_W9q_brE",
+        "name": "Encanto | Tráiler Oficial en español | HD"
+      }
+    },
+    {
+      "id": "tmdb-movie-354912",
+      "title": "Coco",
+      "type": "movie",
+      "description": "A pesar de la desconcertante prohibición de la generación de música de su familia, Miguel sueña con convertirse en un músico consumado como su ídolo, Ernesto de la Cruz. Desesperado por demostrar su talento, Miguel se encuentra en la deslumbrante y colorida Tierra de los Muertos siguiendo una misteriosa cadena de eventos. En el camino, se encuentra con el encantador y tramposo Héctor. Juntos, realizan un viaje extraordinario para descubrir la historia real detrás de la familia de Miguel.",
+      "year": 2017,
+      "releaseDate": "2017-10-27",
+      "rating": "A",
+      "durationOrSeasons": "105 min",
+      "matchRate": 0,
+      "voteAverage": 8.207,
+      "qualityBadges": [],
+      "genres": [
+        "Familia",
+        "Animación",
+        "Música",
+        "Aventura"
+      ],
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt",
+        "Alanna Ubach",
+        "Renée Victor"
+      ],
+      "director": "Lee Unkrich",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "castMembers": [
+        {
+          "id": 1193391,
+          "name": "Anthony Gonzalez",
+          "character": "Miguel Rivera (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/WF7bn6t0LkxwBWyDMWvomVujn7.jpg"
+        },
+        {
+          "id": 258,
+          "name": "Gael García Bernal",
+          "character": "Héctor (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/7uEO29wtdyY9bjt2JN43gVpE6vt.jpg"
+        },
+        {
+          "id": 4589,
+          "name": "Benjamin Bratt",
+          "character": "Ernesto de la Cruz (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/hBenHPT4iJEG2kt5z2TOGnkRZwh.jpg"
+        },
+        {
+          "id": 10402,
+          "name": "Alanna Ubach",
+          "character": "Mamá Imelda (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ffyBAEoW3bDgVJQV3GaHsZ9x29W.jpg"
+        },
+        {
+          "id": 154004,
+          "name": "Renée Victor",
+          "character": "Abuelita (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wAVDqwFhQsRQgO6VIYq6T9Wbbx8.jpg"
+        },
+        {
+          "id": 545087,
+          "name": "Jaime Camil",
+          "character": "Papá (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/njvdXEGN3bSSXpsyVnyKQTXdf1V.jpg"
+        },
+        {
+          "id": 22767,
+          "name": "Alfonso Arau",
+          "character": "Papá Julio (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/5ishPim5akWXSnMbwOWSc3KxDx8.jpg"
+        },
+        {
+          "id": 178667,
+          "name": "Herbert Siguenza",
+          "character": "Tío Oscar / Tío Felipe (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aVLX3sRMZp1qIfqCRHgjjy2NfGI.jpg"
+        },
+        {
+          "id": 86498,
+          "name": "Gabriel Iglesias",
+          "character": "Clerk (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8Bjy3RZ5TfNs3oUOUpxTv84G01f.jpg"
+        },
+        {
+          "id": 4992,
+          "name": "Lombardo Boyar",
+          "character": "Plaza Mariachi / Gustavo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wwWs0u2QDz1XOakR05C0BYJCfM1.jpg"
+        },
+        {
+          "id": 1043869,
+          "name": "Ana Ofelia Murguía",
+          "character": "Mamá Coco (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rjlxNNR3t2BXDm1yjXLHx5489cV.jpg"
+        },
+        {
+          "id": 1693947,
+          "name": "Natalia Cordova-Buckley",
+          "character": "Frida Kahlo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/sWqzbY7xgw9dPhFQJOcging3QMu.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "4o4ovPKvTOI",
+        "name": "Coco de Disney•Pixar | Segundo Tráiler Oficial para España | HD"
+      }
+    },
+    {
+      "id": "tmdb-movie-109445",
+      "title": "Frozen: Una Aventura Congelada",
+      "type": "movie",
+      "description": "Cuando la recién coronada Reina Elsa accidentalmente usa su poder para convertir cosas en hielo y maldecir su hogar en un invierno infinito, su hermana Anna se une a un hombre de montaña, su juguetón reno y un muñeco de nieve para cambiar las condiciones climáticas.",
+      "year": 2013,
+      "releaseDate": "2013-11-20",
+      "rating": "AA",
+      "durationOrSeasons": "102 min",
+      "matchRate": 0,
+      "voteAverage": 7.249,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Fantasía"
+      ],
+      "cast": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Jonathan Groff",
+        "Josh Gad",
+        "Santino Fontana"
+      ],
+      "director": "Jennifer Lee, Chris Buck",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "castMembers": [
+        {
+          "id": 40462,
+          "name": "Kristen Bell",
+          "character": "Anna (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
+        },
+        {
+          "id": 19394,
+          "name": "Idina Menzel",
+          "character": "Elsa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eGsyJmAZNV5tUU4RYy2DIRlFVpW.jpg"
+        },
+        {
+          "id": 221611,
+          "name": "Jonathan Groff",
+          "character": "Kristoff (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
+        },
+        {
+          "id": 54415,
+          "name": "Josh Gad",
+          "character": "Olaf (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+        },
+        {
+          "id": 1188241,
+          "name": "Santino Fontana",
+          "character": "Hans (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3EtNGPVBN5bBamV817n43kFd4MB.jpg"
+        },
+        {
+          "id": 21088,
+          "name": "Alan Tudyk",
+          "character": "Duke (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+        },
+        {
+          "id": 8785,
+          "name": "Ciarán Hinds",
+          "character": "Pabbie / Grandpa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+        },
+        {
+          "id": 70238,
+          "name": "Chris Williams",
+          "character": "Oaken (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eE2NDdeKN1DC3XuV6L4xuEbVaS.jpg"
+        },
+        {
+          "id": 16842,
+          "name": "Stephen J. Anderson",
+          "character": "Kai (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/csdeskOXUe9iHQBe7OqZwpQ2lRk.jpg"
+        },
+        {
+          "id": 1297610,
+          "name": "Maia Wilson",
+          "character": "Bulda (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/fqKBpJsMaGFFU5PlOD1TY3ivogK.jpg"
+        },
+        {
+          "id": 3202,
+          "name": "Edie McClurg",
+          "character": "Gerda (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vU5y4hZe1WhqDAPP5jEfrWv4Iaq.jpg"
+        },
+        {
+          "id": 74573,
+          "name": "Robert Pine",
+          "character": "Bishop (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/xZM1qLqmRprnZYXa8Ugsmo00zL9.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "QTvcYow0Z5U",
+        "name": "Frozen, el reino del hielo | Nuevo Tráiler Oficial | Disney Oficial"
+      }
+    },
+    {
+      "id": "tmdb-movie-277834",
+      "title": "Moana: Un mar de aventuras",
+      "type": "movie",
+      "description": "En la antigua Polinesia, cuando una terrible maldición del semidiós Maui llega a la isla de Moana, ella responde al llamado del océano para buscar al semidiós y arreglar las cosas.",
+      "year": 2016,
+      "releaseDate": "2016-10-13",
+      "rating": "A",
+      "durationOrSeasons": "107 min",
+      "matchRate": 0,
+      "voteAverage": 7.564,
+      "qualityBadges": [],
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Familia",
+        "Animación"
+      ],
+      "cast": [
+        "Auliʻi Cravalho",
+        "Dwayne Johnson",
+        "Rachel House",
+        "Temuera Morrison",
+        "Jemaine Clement"
+      ],
+      "director": "John Musker, Ron Clements",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
+      "castMembers": [
+        {
+          "id": 1564846,
+          "name": "Auliʻi Cravalho",
+          "character": "Moana (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vEroqcnM2g6yY7qXDAie7hx2Cyp.jpg"
+        },
+        {
+          "id": 18918,
+          "name": "Dwayne Johnson",
+          "character": "Maui (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "id": 15298,
+          "name": "Rachel House",
+          "character": "Gramma Tala (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/2LCQF7Bn0I91o17GGkox0ZhhbE7.jpg"
+        },
+        {
+          "id": 7242,
+          "name": "Temuera Morrison",
+          "character": "Chief Tui (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/qGGYYjLMfuWmywgVixsu88PIbJn.jpg"
+        },
+        {
+          "id": 55936,
+          "name": "Jemaine Clement",
+          "character": "Tamatoa (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/6eiNbeurpHb2fxIeT0RrJ0wRI25.jpg"
+        },
+        {
+          "id": 151246,
+          "name": "Nicole Scherzinger",
+          "character": "Sina (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/kKG7zJvVReTipBYDD3aqHj4uPBe.jpg"
+        },
+        {
+          "id": 21088,
+          "name": "Alan Tudyk",
+          "character": "Heihei / Villager #3 (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+        },
+        {
+          "id": 1716550,
+          "name": "Louise Bush",
+          "character": "Toddler Moana (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 89843,
+          "name": "Oscar Kightley",
+          "character": "Fisherman (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vFVWVtJXxbwNzANrvjHpXJZ8uaK.jpg"
+        },
+        {
+          "id": 1349600,
+          "name": "Troy Polamalu",
+          "character": "Villager #1 (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wwOV9ETBQh3kCeqW4K0lpXDiqrm.jpg"
+        },
+        {
+          "id": 1742290,
+          "name": "Puanani Cravalho",
+          "character": "Villager #2 (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 1307751,
+          "name": "Christopher Jackson",
+          "character": "Chief Tui (singing voice) (uncredited)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/tPzdVCV8LsWvgVm0EYonuuzgt0H.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "tmpTGztGJ8E",
+        "name": "Vaiana - Tráiler oficial en español | Disney Oficial"
+      }
+    },
+    {
+      "id": "tmdb-movie-269149",
+      "title": "Zootopia",
+      "type": "movie",
+      "description": "Decidida a demostrar su valía, la oficial Judy Hopps, la primera conejita de la fuerza policial de Zootopia, aprovecha la oportunidad de resolver su primer caso, incluso si eso significa asociarse con el zorro estafador Nick Wilde para resolver el misterio.",
+      "year": 2016,
+      "releaseDate": "2016-02-11",
+      "rating": "A",
+      "durationOrSeasons": "109 min",
+      "matchRate": 0,
+      "voteAverage": 7.765,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Familia",
+        "Comedia"
+      ],
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Idris Elba",
+        "Jenny Slate",
+        "Nate Torrence"
+      ],
+      "director": "Byron Howard, Rich Moore",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "castMembers": [
+        {
+          "id": 417,
+          "name": "Ginnifer Goodwin",
+          "character": "Judy Hopps (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eByMpalFhQxUYuzA0srCN8rnfOZ.jpg"
+        },
+        {
+          "id": 23532,
+          "name": "Jason Bateman",
+          "character": "Nick Wilde (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8e6mt0vGjPo6eW52gqRuXy5YnfN.jpg"
+        },
+        {
+          "id": 17605,
+          "name": "Idris Elba",
+          "character": "Chief Bogo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
+        },
+        {
+          "id": 213001,
+          "name": "Jenny Slate",
+          "character": "Bellwether (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/mMxsNO6r966ut0sordYzj2iDOb6.jpg"
+        },
+        {
+          "id": 41565,
+          "name": "Nate Torrence",
+          "character": "Clawhauser (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/yT9o149xPygdY0NsF9sNgiQwuru.jpg"
+        },
+        {
+          "id": 5149,
+          "name": "Bonnie Hunt",
+          "character": "Bonnie Hopps (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/tT9C6uLztgN8OxJULq6F9iEzqlA.jpg"
+        },
+        {
+          "id": 27530,
+          "name": "Don Lake",
+          "character": "Stu Hopps (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zVcMF2Jtv1W3mvzYDE3JiFfw2PG.jpg"
+        },
+        {
+          "id": 63208,
+          "name": "Tommy Chong",
+          "character": "Yax (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/4jCJpbssCSGc5jhmrBMoGvWNQDf.jpg"
+        },
+        {
+          "id": 18999,
+          "name": "J.K. Simmons",
+          "character": "Mayor Lionheart (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg"
+        },
+        {
+          "id": 6944,
+          "name": "Octavia Spencer",
+          "character": "Mrs. Otterton (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
+        },
+        {
+          "id": 21088,
+          "name": "Alan Tudyk",
+          "character": "Duke Weaselton (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+        },
+        {
+          "id": 446511,
+          "name": "Shakira",
+          "character": "Gazelle (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/20k7YtDH2iU3KdAysdDPlZz7uhf.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "rWq7HL67CsY",
+        "name": "Zootrópolis | Tercer Tráiler Oficial | HD"
+      }
+    },
+    {
+      "id": "tmdb-movie-976573",
+      "title": "Elementos",
+      "type": "movie",
+      "description": "En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.",
+      "year": 2023,
+      "releaseDate": "2023-06-14",
+      "rating": "A",
+      "durationOrSeasons": "93 min",
+      "matchRate": 0,
+      "voteAverage": 7.579,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Romance"
+      ],
+      "cast": [
+        "Leah Lewis",
+        "Mamoudou Athie",
+        "Ronnie del Carmen",
+        "Shila Ommi",
+        "Wendi McLendon-Covey"
+      ],
+      "director": "Peter Sohn",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+      "castMembers": [
+        {
+          "id": 1087262,
+          "name": "Leah Lewis",
+          "character": "Ember (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/4TTwg4Wrpe6qa1NrGKP508v2j3A.jpg"
+        },
+        {
+          "id": 1639848,
+          "name": "Mamoudou Athie",
+          "character": "Wade (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dUsJ41XjNUEHGQjQcGjBsytrGqo.jpg"
+        },
+        {
+          "id": 1236458,
+          "name": "Ronnie del Carmen",
+          "character": "Bernie (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lPCmkQK76DOgkmcRjg9394QPyAu.jpg"
+        },
+        {
+          "id": 2073564,
+          "name": "Shila Ommi",
+          "character": "Cinder (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/i9m2RGrANNxidj0bVKlSs0zHPNX.jpg"
+        },
+        {
+          "id": 63234,
+          "name": "Wendi McLendon-Covey",
+          "character": "Gale (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/d8VKC8Ms3u9XiW4e4jsy2grP02d.jpg"
+        },
+        {
+          "id": 11514,
+          "name": "Catherine O'Hara",
+          "character": "Brook (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
+        },
+        {
+          "id": 3983226,
+          "name": "Mason Wertheimer",
+          "character": "Clod (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vpjZTxItJMpkjFrls2kpVnJq1H.jpg"
+        },
+        {
+          "id": 1217619,
+          "name": "Ronobir Lahiri",
+          "character": "Harold (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/uZQu5zBGxE62uGP7qaGhjQ79bn3.jpg"
+        },
+        {
+          "id": 1576334,
+          "name": "Wilma Bonet",
+          "character": "Flarrietta (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/2YC8C8FXWQZ4UXv3wAkWUtmqJLY.jpg"
+        },
+        {
+          "id": 1663974,
+          "name": "Joe Pera",
+          "character": "Fern (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lzf1mnclmHo4y53ZpvtlkWgFunZ.jpg"
+        },
+        {
+          "id": 157067,
+          "name": "Matthew Yang King",
+          "character": "Alan / Lutz / Earth Pruner (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/4ck5cTZit0GZVynMSPOEbrF6qTp.jpg"
+        },
+        {
+          "id": 4078463,
+          "name": "Clara Lin Ding",
+          "character": "Little Kid Ember (voice)",
+          "imageUrl": ""
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "MgzHRIeaOL8",
+        "name": "#Elementos de Disney y Pixar | Tráiler Oficial | Doblado"
+      }
+    },
+    {
+      "id": "tmdb-movie-9502",
+      "title": "Kung Fu Panda",
+      "type": "movie",
+      "description": "Cuando el Valle de la Paz se ve amenazado, el perezoso Po el panda descubre su destino como el “elegido” y se entrena para convertirse en un héroe de kung fu, pero no será fácil transformar al vago desaliñado en un valiente guerrero. Depende del Maestro Shifu y los Cinco Furiosos: Tigresa, Grulla, Mantis, Víbora y Mono: intentarlo.",
+      "year": 2008,
+      "releaseDate": "2008-06-04",
+      "rating": "A",
+      "durationOrSeasons": "92 min",
+      "matchRate": 0,
+      "voteAverage": 7.348,
+      "qualityBadges": [],
+      "genres": [
+        "Acción",
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": [
+        "Jack Black",
+        "Dustin Hoffman",
+        "Angelina Jolie",
+        "Ian McShane",
+        "Seth Rogen"
+      ],
+      "director": "Mark Osborne, John Stevenson",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "castMembers": [
+        {
+          "id": 70851,
+          "name": "Jack Black",
+          "character": "Po (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "id": 4483,
+          "name": "Dustin Hoffman",
+          "character": "Shifu (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
+        },
+        {
+          "id": 11701,
+          "name": "Angelina Jolie",
+          "character": "Tigress (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bXNxIKcJ5cNNW8QFrBPWcfTSu9x.jpg"
+        },
+        {
+          "id": 6972,
+          "name": "Ian McShane",
+          "character": "Tai Lung (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rteBJYNgD1yGsHg2HGZAIrYHz1t.jpg"
+        },
+        {
+          "id": 19274,
+          "name": "Seth Rogen",
+          "character": "Mantis (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+        },
+        {
+          "id": 140,
+          "name": "Lucy Liu",
+          "character": "Viper (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
+        },
+        {
+          "id": 212,
+          "name": "David Cross",
+          "character": "Crane (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aYsbAtUu5oWk1p8RY31k3w5Emul.jpg"
+        },
+        {
+          "id": 9462,
+          "name": "Randall Duk Kim",
+          "character": "Oogway (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/31T1gSUP67F2qPI3x6uLJn3Sat7.jpg"
+        },
+        {
+          "id": 20904,
+          "name": "James Hong",
+          "character": "Mr. Ping (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg"
+        },
+        {
+          "id": 58873,
+          "name": "Dan Fogler",
+          "character": "Zeng (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zJWbLEjfbDthBMucq9M6L4GJXL3.jpg"
+        },
+        {
+          "id": 61981,
+          "name": "Michael Clarke Duncan",
+          "character": "Commander Vachir (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3RX8OBqt3gbvFwKYZqiom4O3Ta6.jpg"
+        },
+        {
+          "id": 18897,
+          "name": "Jackie Chan",
+          "character": "Monkey (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "NRc-ze7Wrxw",
+        "name": "Kung Fu Panda | Official Trailer"
+      }
+    },
+    {
+      "id": "tmdb-movie-10191",
+      "title": "Cómo Entrenar A Tu Dragón",
+      "type": "movie",
+      "description": "Un desventurado joven vikingo que aspira a cazar dragones se convierte en el improbable amigo de un joven dragón, y aprende que puede haber más en las criaturas de lo que suponía.",
+      "year": 2010,
+      "releaseDate": "2010-03-18",
+      "rating": "AA",
+      "durationOrSeasons": "98 min",
+      "matchRate": 0,
+      "voteAverage": 7.868,
+      "qualityBadges": [],
+      "genres": [
+        "Fantasía",
+        "Aventura",
+        "Animación",
+        "Familia"
+      ],
+      "cast": [
+        "Jay Baruchel",
+        "Gerard Butler",
+        "Craig Ferguson",
+        "America Ferrera",
+        "Jonah Hill"
+      ],
+      "director": "Chris Sanders, Dean DeBlois",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+      "castMembers": [
+        {
+          "id": 449,
+          "name": "Jay Baruchel",
+          "character": "Hiccup (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/1GYJeQzPcY9Pfmc3FFsBwClkCv7.jpg"
+        },
+        {
+          "id": 17276,
+          "name": "Gerard Butler",
+          "character": "Stoick (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
+        },
+        {
+          "id": 24264,
+          "name": "Craig Ferguson",
+          "character": "Gobber (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/mBxNrOxdQeM7bVBveE47Syj9ES6.jpg"
+        },
+        {
+          "id": 59174,
+          "name": "America Ferrera",
+          "character": "Astrid (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+        },
+        {
+          "id": 21007,
+          "name": "Jonah Hill",
+          "character": "Snotlout (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cymlWttB83MsAGR2EkTgANtjeRH.jpg"
+        },
+        {
+          "id": 54691,
+          "name": "Christopher Mintz-Plasse",
+          "character": "Fishlegs (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dnj2qyxmPt5JF5uurbXQLegppAx.jpg"
+        },
+        {
+          "id": 51990,
+          "name": "T.J. Miller",
+          "character": "Tuffnut (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rRrVvBxOkyYM5XdLXimShHR1Itn.jpg"
+        },
+        {
+          "id": 41091,
+          "name": "Kristen Wiig",
+          "character": "Ruffnut (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/gEKYhc3HvNxWhxneVfeePu0rTm.jpg"
+        },
+        {
+          "id": 130081,
+          "name": "Robin Atkin Downes",
+          "character": "Ack (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/qb4xPIJGiKyiQ2MhSDQzFWxN0jS.jpg"
+        },
+        {
+          "id": 138619,
+          "name": "Philip McGrade",
+          "character": "Starkard (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lyKBxfuog706oJCu86PTAc5PFAD.jpg"
+        },
+        {
+          "id": 138620,
+          "name": "Kieron Elliott",
+          "character": "Hoark the Haggard (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/81KvtzBIaTUg02cLG5FEOgRHsqg.jpg"
+        },
+        {
+          "id": 55398,
+          "name": "Ashley Jensen",
+          "character": "Phlegma the Fierce (Voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/iDewhUriZzdJ2vbehTQD5cxi1yv.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "KZtbJ_I9IFM",
+        "name": "HOW TO TRAIN YOUR DRAGON - DVD Trailer"
+      }
+    }
+  ],
+  "series": [
+    {
+      "id": "tmdb-tv-82728",
+      "title": "Bluey",
+      "type": "series",
+      "description": "Bluey es una perrita de seis años incansable. Esta pastor ganadero australiano azul convierte el día a día con su familia en una aventura extraordinaria y desarrolla así tanto su imaginación como su capacidad mental, física y emocional.",
+      "year": 2018,
+      "releaseDate": "2018-10-01",
+      "rating": "AA",
+      "durationOrSeasons": "4 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 52
+        },
+        {
+          "number": 2,
+          "episodeCount": 52
+        },
+        {
+          "number": 3,
+          "episodeCount": 49
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 8.585,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Kids"
+      ],
+      "cast": [
+        "Dave McCormack",
+        "Melanie Zanetti"
+      ],
+      "director": "Joe Brumm",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+      "castMembers": [
+        {
+          "id": 2139632,
+          "name": "Dave McCormack",
+          "character": "Bandit Heeler (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/tF2Xy0bqOf1C2CQjEX8TL9yuKSA.jpg"
+        },
+        {
+          "id": 1312450,
+          "name": "Melanie Zanetti",
+          "character": "Chilli Heeler (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lbUQ7ilvBtWMU23reKsHg3jRmsf.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "2ZtG5Ba6iT0",
+        "name": "Official Trailer 🎥| Bluey | Disney Junior"
+      }
+    },
+    {
+      "id": "tmdb-tv-12225",
+      "title": "Peppa Pig",
+      "type": "series",
+      "description": "Unos personajes simpáticos llenos de energía y actividad donde predomina el compañerismo. Peppa, su familia y amigos encarnan valores que sirven de ejemplo a los más pequeños como el amor, la solidaridad, el diálogo familiar entre otros.",
+      "year": 2004,
+      "releaseDate": "2004-05-31",
+      "rating": "AA",
+      "durationOrSeasons": "9 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 52
+        },
+        {
+          "number": 2,
+          "episodeCount": 52
+        },
+        {
+          "number": 3,
+          "episodeCount": 52
+        },
+        {
+          "number": 4,
+          "episodeCount": 52
+        },
+        {
+          "number": 5,
+          "episodeCount": 52
+        },
+        {
+          "number": 6,
+          "episodeCount": 52
+        },
+        {
+          "number": 7,
+          "episodeCount": 65
+        },
+        {
+          "number": 8,
+          "episodeCount": 52
+        },
+        {
+          "number": 9,
+          "episodeCount": 63
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 6.524,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Kids"
+      ],
+      "cast": [
+        "John Sparkes",
+        "Morwenna Banks",
+        "Richard Ridings",
+        "Alice May",
+        "Frances White"
+      ],
+      "director": "Neville Astley, Mark Baker",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "castMembers": [
+        {
+          "id": 1212388,
+          "name": "John Sparkes",
+          "character": "Narrator (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/kP6nILSReaAU0HpoHrs0nOvGLxU.jpg"
+        },
+        {
+          "id": 59070,
+          "name": "Morwenna Banks",
+          "character": "Mummy Pig / Madame Gazelle (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oraLxvDNim7ixQEcJz9nVqgy0eT.jpg"
+        },
+        {
+          "id": 6645,
+          "name": "Richard Ridings",
+          "character": "Daddy Pig (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/eH3QE45JSgJtw0j14PLcGmEaVOG.jpg"
+        },
+        {
+          "id": 1652812,
+          "name": "Alice May",
+          "character": "George Pig (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 1215096,
+          "name": "Frances White",
+          "character": "Granny Pig (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zomX54wdaQSZGwsBLgvNtVIydwn.jpg"
+        },
+        {
+          "id": 26706,
+          "name": "David Rintoul",
+          "character": "Granddad Dog (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/uvxd4FnNsYNE5vDfOhBo2pZLbaW.jpg"
+        },
+        {
+          "id": 157719,
+          "name": "David Graham",
+          "character": "Grandpa Pig (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/gmoxHoiMiEbUG5MX2fWRSuxp587.jpg"
+        },
+        {
+          "id": 1243707,
+          "name": "Sarah Ann Kennedy",
+          "character": "Miss Rabbit (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/l7mv3xp5pGuxbJgQl4nO88YE9iD.jpg"
+        },
+        {
+          "id": 1232361,
+          "name": "Andy Hamilton",
+          "character": "Dr. Elephant (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lKxvXHDRECBeiGCW030tllESDPh.jpg"
+        },
+        {
+          "id": 8318,
+          "name": "Brian Blessed",
+          "character": "Grampy Rabbit (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3mLIr94V5IOA5ndY6GyqKKcyrX6.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "_X3PfLyJVRw",
+        "name": "Peppa Pig en Español 🐷 ¡Hace Muchos Años!"
+      }
+    },
+    {
+      "id": "tmdb-tv-57532",
+      "title": "Paw Patrol: Patrulla de Cachorros",
+      "type": "series",
+      "description": "Un grupo de seis perritos de rescate dirigidos por un chico experto en tecnología llamado Ryder, tienen muchas aventuras en su patrulla de cachorros, ningún trabajo es demasiado grande y ningún cachorro muy pequeño para proteger a la comunidad.",
+      "year": 2013,
+      "releaseDate": "2013-08-12",
+      "rating": "AA",
+      "durationOrSeasons": "14 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 47
+        },
+        {
+          "number": 2,
+          "episodeCount": 47
+        },
+        {
+          "number": 3,
+          "episodeCount": 50
+        },
+        {
+          "number": 4,
+          "episodeCount": 45
+        },
+        {
+          "number": 5,
+          "episodeCount": 49
+        },
+        {
+          "number": 6,
+          "episodeCount": 47
+        },
+        {
+          "number": 7,
+          "episodeCount": 47
+        },
+        {
+          "number": 8,
+          "episodeCount": 47
+        },
+        {
+          "number": 9,
+          "episodeCount": 42
+        },
+        {
+          "number": 10,
+          "episodeCount": 49
+        },
+        {
+          "number": 11,
+          "episodeCount": 50
+        },
+        {
+          "number": 12,
+          "episodeCount": 20
+        },
+        {
+          "number": 13,
+          "episodeCount": 19
+        },
+        {
+          "number": 14,
+          "episodeCount": 19
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Kids"
+      ],
+      "cast": [
+        "Owen Mason",
+        "Tristan Samuel",
+        "Gage Munroe",
+        "Kallan Holley",
+        "Stuart Ralston"
+      ],
+      "director": "Keith Chapman",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "youtubeTrailer": {
+        "key": "pOuEucQRBFY",
+        "name": "All PAW Patrol Theme Songs! (Seasons 1-13, Mighty Pups + MORE) 🎵 | Music for Kids #THEMESONG"
+      },
+      "castMembers": [
+        {
+          "id": 1564602,
+          "name": "Owen Mason",
+          "character": "Ryder (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/umn0bD9qPdILE5hKlwL6nDRkU1q.jpg"
+        },
+        {
+          "id": 2095419,
+          "name": "Tristan Samuel",
+          "character": "Chase (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jvSe0e3z7Jx9phAAvN2MKocRO6h.jpg"
+        },
+        {
+          "id": 119251,
+          "name": "Gage Munroe",
+          "character": "Marshall (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lEeflzrrDK4uCqwqwVvYURSscH5.jpg"
+        },
+        {
+          "id": 2095429,
+          "name": "Kallan Holley",
+          "character": "Skye (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/l1POWrTgqn2Q6WrYtiy2SqAlnCD.jpg"
+        },
+        {
+          "id": 2095425,
+          "name": "Stuart Ralston",
+          "character": "Rocky (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vK5eQf6sS4UO1VXUN1Km4azdCmi.jpg"
+        },
+        {
+          "id": 1564603,
+          "name": "Devan Cohen",
+          "character": "Rubble (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zD6WjkN9Stk5H5UFyqCGjKfdWkB.jpg"
+        },
+        {
+          "id": 2095427,
+          "name": "Alex Thorne",
+          "character": "Zuma (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vIw4PhvWeKvq4Y3HYwTgdZqHemm.jpg"
+        },
+        {
+          "id": 1227611,
+          "name": "Ron Pardo",
+          "character": "Cap'n Turbot / Mayor Humdinger / Farmer Al (voz)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/hE4QOBmPqstfmBVXmlcJmsljUMw.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-tv-37472",
+      "title": "Octonautas",
+      "type": "series",
+      "description": "Valientes exploradores submarinos conocidos como los Octonautas navegan por los océanos del mundo para proteger y ayudar a las criaturas marinas en problemas.",
+      "year": 2010,
+      "releaseDate": "2010-10-05",
+      "rating": "AA",
+      "durationOrSeasons": "11 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 50
+        },
+        {
+          "number": 2,
+          "episodeCount": 22
+        },
+        {
+          "number": 3,
+          "episodeCount": 20
+        },
+        {
+          "number": 4,
+          "episodeCount": 24
+        },
+        {
+          "number": 5,
+          "episodeCount": 27
+        },
+        {
+          "number": 6,
+          "episodeCount": 26
+        },
+        {
+          "number": 7,
+          "episodeCount": 26
+        },
+        {
+          "number": 8,
+          "episodeCount": 26
+        },
+        {
+          "number": 9,
+          "episodeCount": 26
+        },
+        {
+          "number": 10,
+          "episodeCount": 11
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.1,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Kids",
+        "Action & Adventure"
+      ],
+      "cast": [
+        "Keith Wickham",
+        "Simon Greenall",
+        "Jo Wyatt",
+        "Rob Rackstraw",
+        "Ross Breen"
+      ],
+      "director": "Michael C. Murphy, Vicki Wong",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/lbdBBEnto6xPQ8oKHt5P9r3JCfH.jpg",
+      "castMembers": [
+        {
+          "id": 477282,
+          "name": "Keith Wickham",
+          "character": "",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/t1bB7BaVV6UBM1QfTiZzuEtDcC7.jpg"
+        },
+        {
+          "id": 155527,
+          "name": "Simon Greenall",
+          "character": "",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oe6HQ5bqb2uXITUC2s7rXHwfDLN.jpg"
+        },
+        {
+          "id": 1237892,
+          "name": "Jo Wyatt",
+          "character": "",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/udE0OdtPjR1tnGMSs46f9yixC7q.jpg"
+        },
+        {
+          "id": 216098,
+          "name": "Rob Rackstraw",
+          "character": "",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/tpTK6n6XOqwLRolZ9nOCX7q06mS.jpg"
+        },
+        {
+          "id": 2058640,
+          "name": "Ross Breen",
+          "character": "Captain Barnacles",
+          "imageUrl": ""
+        },
+        {
+          "id": 340927,
+          "name": "Teresa Gallagher",
+          "character": "Dashi",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/2oHiEkrPfgbfKllBFDAhZK4v1Of.jpg"
+        },
+        {
+          "id": 3620677,
+          "name": "Michael Murphy",
+          "character": "Vegimals",
+          "imageUrl": ""
+        },
+        {
+          "id": 1713571,
+          "name": "Paul Panting",
+          "character": "Peso",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/1DRiIGtf2SMk4Dq0nIoxGNE1qsn.jpg"
+        },
+        {
+          "id": 1451887,
+          "name": "Mary Murphy",
+          "character": "Dashi",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/2l4BU16ut24U9gw7SKV0FKTqrMB.jpg"
+        },
+        {
+          "id": 1216193,
+          "name": "Shelley Longworth",
+          "character": "Additional Voices",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/3xmAf3EckRU5OzYEDlUdawMW0MW.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "dnyLnL-0CuQ",
+        "name": "Octonauts | Official Preview | Disney Junior"
+      }
+    },
+    {
+      "id": "tmdb-tv-502",
+      "title": "Sesame Street: Plaza Sésamo",
+      "type": "series",
+      "description": "En una calle especial del centro de la ciudad, los habitantes —humanos y marionetas— enseñan a los niños en edad preescolar conceptos educativos y sociales básicos mediante la comedia, los dibujos animados, los juegos y las canciones.",
+      "year": 1969,
+      "releaseDate": "1969-11-10",
+      "rating": "AA",
+      "durationOrSeasons": "56 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 130
+        },
+        {
+          "number": 2,
+          "episodeCount": 145
+        },
+        {
+          "number": 3,
+          "episodeCount": 130
+        },
+        {
+          "number": 4,
+          "episodeCount": 130
+        },
+        {
+          "number": 5,
+          "episodeCount": 130
+        },
+        {
+          "number": 6,
+          "episodeCount": 130
+        },
+        {
+          "number": 7,
+          "episodeCount": 130
+        },
+        {
+          "number": 8,
+          "episodeCount": 130
+        },
+        {
+          "number": 9,
+          "episodeCount": 84
+        },
+        {
+          "number": 10,
+          "episodeCount": 130
+        },
+        {
+          "number": 11,
+          "episodeCount": 130
+        },
+        {
+          "number": 12,
+          "episodeCount": 130
+        },
+        {
+          "number": 13,
+          "episodeCount": 31
+        },
+        {
+          "number": 14,
+          "episodeCount": 130
+        },
+        {
+          "number": 15,
+          "episodeCount": 130
+        },
+        {
+          "number": 16,
+          "episodeCount": 130
+        },
+        {
+          "number": 17,
+          "episodeCount": 130
+        },
+        {
+          "number": 18,
+          "episodeCount": 31
+        },
+        {
+          "number": 19,
+          "episodeCount": 33
+        },
+        {
+          "number": 20,
+          "episodeCount": 33
+        },
+        {
+          "number": 21,
+          "episodeCount": 36
+        },
+        {
+          "number": 22,
+          "episodeCount": 130
+        },
+        {
+          "number": 23,
+          "episodeCount": 44
+        },
+        {
+          "number": 24,
+          "episodeCount": 71
+        },
+        {
+          "number": 25,
+          "episodeCount": 31
+        },
+        {
+          "number": 26,
+          "episodeCount": 33
+        },
+        {
+          "number": 27,
+          "episodeCount": 32
+        },
+        {
+          "number": 28,
+          "episodeCount": 56
+        },
+        {
+          "number": 29,
+          "episodeCount": 130
+        },
+        {
+          "number": 30,
+          "episodeCount": 65
+        },
+        {
+          "number": 31,
+          "episodeCount": 65
+        },
+        {
+          "number": 32,
+          "episodeCount": 65
+        },
+        {
+          "number": 33,
+          "episodeCount": 50
+        },
+        {
+          "number": 34,
+          "episodeCount": 33
+        },
+        {
+          "number": 35,
+          "episodeCount": 26
+        },
+        {
+          "number": 36,
+          "episodeCount": 26
+        },
+        {
+          "number": 37,
+          "episodeCount": 26
+        },
+        {
+          "number": 38,
+          "episodeCount": 26
+        },
+        {
+          "number": 39,
+          "episodeCount": 26
+        },
+        {
+          "number": 40,
+          "episodeCount": 26
+        },
+        {
+          "number": 41,
+          "episodeCount": 26
+        },
+        {
+          "number": 42,
+          "episodeCount": 26
+        },
+        {
+          "number": 43,
+          "episodeCount": 27
+        },
+        {
+          "number": 44,
+          "episodeCount": 26
+        },
+        {
+          "number": 45,
+          "episodeCount": 27
+        },
+        {
+          "number": 46,
+          "episodeCount": 35
+        },
+        {
+          "number": 47,
+          "episodeCount": 35
+        },
+        {
+          "number": 48,
+          "episodeCount": 35
+        },
+        {
+          "number": 49,
+          "episodeCount": 35
+        },
+        {
+          "number": 50,
+          "episodeCount": 35
+        },
+        {
+          "number": 51,
+          "episodeCount": 35
+        },
+        {
+          "number": 52,
+          "episodeCount": 35
+        },
+        {
+          "number": 53,
+          "episodeCount": 35
+        },
+        {
+          "number": 54,
+          "episodeCount": 35
+        },
+        {
+          "number": 55,
+          "episodeCount": 35
+        },
+        {
+          "number": 56,
+          "episodeCount": 17
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.143,
+      "qualityBadges": [],
+      "genres": [
+        "Kids",
+        "Comedia"
+      ],
+      "cast": [
+        "Sonia Manzano",
+        "Roscoe Orman",
+        "Martin P. Robinson",
+        "Suki Lopez",
+        "Violet Tinnirello"
+      ],
+      "director": "Lloyd Morrisett, Joan Ganz Cooney, Jim Henson",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "castMembers": [
+        {
+          "id": 120608,
+          "name": "Sonia Manzano",
+          "character": "Maria Figueroa Rodriguez",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/A6TS7GLwbC4tVfr686IaNH2DTXe.jpg"
+        },
+        {
+          "id": 90776,
+          "name": "Roscoe Orman",
+          "character": "Gordon Robinson",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/xslKXOC0xrhq04il4VqAfzVbiR1.jpg"
+        },
+        {
+          "id": 226789,
+          "name": "Martin P. Robinson",
+          "character": "Telly Monster / Aloysius Snuffleupagus / Irvine / Slimey (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dp4eCUrC45cIdyw5eY4Cy1aWh76.jpg"
+        },
+        {
+          "id": 2178109,
+          "name": "Suki Lopez",
+          "character": "Nina",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wcZ0dJxsczGW4iaIK5HaUJJAIDI.jpg"
+        },
+        {
+          "id": 2989183,
+          "name": "Violet Tinnirello",
+          "character": "Charlie",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/fEzAwKsUSqnOZzBKZkL91gyU6L9.jpg"
+        },
+        {
+          "id": 1232608,
+          "name": "Jennifer Barnhart",
+          "character": "Zoe (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/t7eAJ5mLmTI7OInLup79LBu20ov.jpg"
+        },
+        {
+          "id": 2452629,
+          "name": "Ryan Dillon",
+          "character": "Elmo (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lvnMJfeubWplY7U262GPyasbHbD.jpg"
+        },
+        {
+          "id": 1237534,
+          "name": "Alan Muraoka",
+          "character": "Alan",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/pn8bSfoUg6YWeEF0O3OnOK38oM5.jpg"
+        },
+        {
+          "id": 6436428,
+          "name": "Jimmica Collins",
+          "character": "Grandma Nell (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nWqwqhsLKj3bMjKNzdf38TpWg3v.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "mUO8Tafv0wE",
+        "name": "¡«Sesame Street» llega a Netflix! | Tráiler oficial | Netflix"
+      }
+    },
+    {
+      "id": "tmdb-tv-656",
+      "title": "Jorge El curioso",
+      "type": "series",
+      "description": "Un curioso y dulce mono africano llamado George, que siempre se está metiendo en problemas, aprende acerca del perdón y la curiosidad juguetona.",
+      "year": 2006,
+      "releaseDate": "2006-09-04",
+      "rating": "AA",
+      "durationOrSeasons": "15 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 60
+        },
+        {
+          "number": 2,
+          "episodeCount": 40
+        },
+        {
+          "number": 3,
+          "episodeCount": 22
+        },
+        {
+          "number": 4,
+          "episodeCount": 18
+        },
+        {
+          "number": 5,
+          "episodeCount": 20
+        },
+        {
+          "number": 6,
+          "episodeCount": 20
+        },
+        {
+          "number": 7,
+          "episodeCount": 12
+        },
+        {
+          "number": 8,
+          "episodeCount": 12
+        },
+        {
+          "number": 9,
+          "episodeCount": 12
+        },
+        {
+          "number": 10,
+          "episodeCount": 28
+        },
+        {
+          "number": 11,
+          "episodeCount": 29
+        },
+        {
+          "number": 12,
+          "episodeCount": 29
+        },
+        {
+          "number": 13,
+          "episodeCount": 30
+        },
+        {
+          "number": 14,
+          "episodeCount": 29
+        },
+        {
+          "number": 15,
+          "episodeCount": 28
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.21,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Familia",
+        "Kids"
+      ],
+      "cast": [
+        "Frank Welker",
+        "Jeff Bennett",
+        "Rino Romano",
+        "Jim Cummings",
+        "Rob Paulsen"
+      ],
+      "director": "Margret Rey, H.A. Rey",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/vn9iFlwSvl8B9YE1qayrKWMxoEV.jpg",
+      "castMembers": [
+        {
+          "id": 15831,
+          "name": "Frank Welker",
+          "character": "George / Bill's Bunnies (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
+        },
+        {
+          "id": 34982,
+          "name": "Jeff Bennett",
+          "character": "The Man with the Yellow Hat (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg"
+        },
+        {
+          "id": 110799,
+          "name": "Rino Romano",
+          "character": "Narrator (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/rpyq7xdQ5zSCHYiwnlPvkx7gLrl.jpg"
+        },
+        {
+          "id": 12077,
+          "name": "Jim Cummings",
+          "character": "Jumpy Squirrel (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg"
+        },
+        {
+          "id": 43125,
+          "name": "Rob Paulsen",
+          "character": "Charkie (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/q3UOsXqiDL5vQHoFyON99O8xh5q.jpg"
+        },
+        {
+          "id": 60739,
+          "name": "Kath Soucie",
+          "character": "The Renkins (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/dSE1JtsdA1aSgIIw415bsXtmkPg.jpg"
+        },
+        {
+          "id": 15274,
+          "name": "E. G. Daily",
+          "character": "Steve (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/sWLXj0yvpMEsZTIsS1ReVQzGnwO.jpg"
+        },
+        {
+          "id": 174514,
+          "name": "Annie Mumolo",
+          "character": "Bill (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/wkdmu4w0cBweYoyaqQQSgaEYoKD.jpg"
+        },
+        {
+          "id": 73016,
+          "name": "Debi Derryberry",
+          "character": "Gnocchi (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/aCVgHnvGBw7ssZA9kl1Pnr5pJjU.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "3XThMiZy0WQ",
+        "name": "Curious George | Official Trailer | Peacock"
+      }
+    },
+    {
+      "id": "tmdb-tv-3934",
+      "title": "La Casa de Mickey Mouse",
+      "type": "series",
+      "description": "Serie de TV (2006-Actualidad) creada y producida por Walt Disney Television Animation para Playhouse Disney. Protagonizada por Mickey Mouse y su pandilla, la serie tiene una finalidad educativa, pues pretende enseñar a los niños a descubrir el mundo.",
+      "year": 2006,
+      "releaseDate": "2006-05-05",
+      "rating": "AA",
+      "durationOrSeasons": "4 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 26
+        },
+        {
+          "number": 2,
+          "episodeCount": 39
+        },
+        {
+          "number": 3,
+          "episodeCount": 32
+        },
+        {
+          "number": 4,
+          "episodeCount": 26
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 6.8,
+      "qualityBadges": [],
+      "genres": [
+        "Kids",
+        "Animación",
+        "Comedia",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "cast": [
+        "Bret Iwan",
+        "Tony Anselmo",
+        "Tress MacNeille",
+        "Russi Taylor",
+        "Bill Farmer"
+      ],
+      "director": "",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/89BPrKS6BoktBPTfWcHMQrFNo8s.jpg",
+      "castMembers": [
+        {
+          "id": 1235060,
+          "name": "Bret Iwan",
+          "character": "Mickey Mouse (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/14m82iewt4tDjaaOmsYWMr6TKQ8.jpg"
+        },
+        {
+          "id": 34478,
+          "name": "Tony Anselmo",
+          "character": "Donald Duck (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/8ocCq9OxVg7A0g7hf7EqeT0QenX.jpg"
+        },
+        {
+          "id": 34983,
+          "name": "Tress MacNeille",
+          "character": "Daisy Duck (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/6JNNnG2hbGVtkf6AtVXEhrV1wsr.jpg"
+        },
+        {
+          "id": 6035,
+          "name": "Russi Taylor",
+          "character": "Minnie Mouse (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/r79GVF7LyBExJP7cRMob8QQZ6IU.jpg"
+        },
+        {
+          "id": 84213,
+          "name": "Bill Farmer",
+          "character": "Goofy / Pluto (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lhezx68R12s5Bsv7d77BrQb7tWA.jpg"
+        },
+        {
+          "id": 43125,
+          "name": "Rob Paulsen",
+          "character": "Toodles (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/q3UOsXqiDL5vQHoFyON99O8xh5q.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "N6uDZw7-3z8",
+        "name": "Mickey Mouse Clubhouse Theme Song | Disney Jr."
+      }
+    },
+    {
+      "id": "tmdb-tv-79",
+      "title": "Dora, la exploradora",
+      "type": "series",
+      "description": "Dora Márquez es una niña de 7 años que, junto a su amigo Botas (un mono de 5 años) emprende en cada episodio un viaje en el que se propone buscar algo que perdió o ayudar a Botas a cumplir con alguna misión.",
+      "year": 2000,
+      "releaseDate": "2000-08-14",
+      "rating": "AA",
+      "durationOrSeasons": "8 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 25
+        },
+        {
+          "number": 2,
+          "episodeCount": 26
+        },
+        {
+          "number": 3,
+          "episodeCount": 21
+        },
+        {
+          "number": 4,
+          "episodeCount": 27
+        },
+        {
+          "number": 5,
+          "episodeCount": 22
+        },
+        {
+          "number": 6,
+          "episodeCount": 18
+        },
+        {
+          "number": 7,
+          "episodeCount": 19
+        },
+        {
+          "number": 8,
+          "episodeCount": 20
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 6.236,
+      "qualityBadges": [],
+      "genres": [
+        "Action & Adventure",
+        "Animación",
+        "Familia",
+        "Kids"
+      ],
+      "cast": [
+        "Kathleen Herles",
+        "Marc Weiner",
+        "Caitlin Sanchez",
+        "Ashley Flemming",
+        "Jacob Medrano"
+      ],
+      "director": "Valerie Walsh, Eric Weiner, Chris Gifford",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/4EvgShbukpyeLBu0BKYNCyQi27y.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/4EvgShbukpyeLBu0BKYNCyQi27y.jpg",
+      "castMembers": [
+        {
+          "id": 131160,
+          "name": "Kathleen Herles",
+          "character": "Dora the Explorer (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/79JwKhVeajucjxABAdv40xJ4zR5.jpg"
+        },
+        {
+          "id": 1212777,
+          "name": "Marc Weiner",
+          "character": "Map / Swiper (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oXIhA02oKzS9b0oXmE1g3tUoSYI.jpg"
+        },
+        {
+          "id": 1212787,
+          "name": "Caitlin Sanchez",
+          "character": "Dora the Explorer (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 1212788,
+          "name": "Ashley Flemming",
+          "character": "Isa (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 1212790,
+          "name": "Jacob Medrano",
+          "character": "Diego (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 1212791,
+          "name": "Alexandria Suarez",
+          "character": "Backpack (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/waq4MISLF1F9AfGCwjdbZGKCQFO.jpg"
+        },
+        {
+          "id": 1212780,
+          "name": "Jose Zelaya",
+          "character": "Tico (voice)",
+          "imageUrl": ""
+        },
+        {
+          "id": 3387610,
+          "name": "Dolly Peter Lopes",
+          "character": "Dora (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ffVt2gIhGVtAl7J5SPRsSM3qjOg.jpg"
+        },
+        {
+          "id": 1099603,
+          "name": "Fatima Ptacek",
+          "character": "Dora the Explorer (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/kUoxDWlc666vG7I3VNZksAF32PR.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "KkjcQcHRBgI",
+        "name": "Dora la Exploradora | Videoclip canción oficial | Nick Jr. España"
+      }
+    },
+    {
+      "id": "tmdb-tv-387",
+      "title": "Bob Esponja",
+      "type": "series",
+      "description": "Serie animada que se desarrolla en el fondo del océano Pacífico, en la ciudad submarina de Fondo de Bikini, donde vive una esponja de mar rectangular y de color amarillo, llamada Bob Esponja.",
+      "year": 1999,
+      "releaseDate": "1999-05-01",
+      "rating": "A",
+      "durationOrSeasons": "18 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 41
+        },
+        {
+          "number": 2,
+          "episodeCount": 36
+        },
+        {
+          "number": 3,
+          "episodeCount": 40
+        },
+        {
+          "number": 4,
+          "episodeCount": 40
+        },
+        {
+          "number": 5,
+          "episodeCount": 36
+        },
+        {
+          "number": 6,
+          "episodeCount": 47
+        },
+        {
+          "number": 7,
+          "episodeCount": 52
+        },
+        {
+          "number": 8,
+          "episodeCount": 52
+        },
+        {
+          "number": 9,
+          "episodeCount": 47
+        },
+        {
+          "number": 10,
+          "episodeCount": 20
+        },
+        {
+          "number": 11,
+          "episodeCount": 51
+        },
+        {
+          "number": 12,
+          "episodeCount": 35
+        },
+        {
+          "number": 13,
+          "episodeCount": 64
+        },
+        {
+          "number": 14,
+          "episodeCount": 23
+        },
+        {
+          "number": 15,
+          "episodeCount": 24
+        },
+        {
+          "number": 16,
+          "episodeCount": 22
+        },
+        {
+          "number": 17,
+          "episodeCount": 26
+        },
+        {
+          "number": 18,
+          "episodeCount": 5
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.723,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": [
+        "Tom Kenny",
+        "Bill Fagerbakke",
+        "Rodger Bumpass",
+        "Clancy Brown",
+        "Carolyn Lawrence"
+      ],
+      "director": "Stephen Hillenburg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "castMembers": [
+        {
+          "id": 78798,
+          "name": "Tom Kenny",
+          "character": "SpongeBob SquarePants / Gary the Snail / French Narrator (voice) / Patchy The Pirate",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/kftXtExrcoTTjyeYmSXJ0Ogr3R7.jpg"
+        },
+        {
+          "id": 34398,
+          "name": "Bill Fagerbakke",
+          "character": "Patrick Star (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/zntKKc1uT53BnIihmzbq601eWKZ.jpg"
+        },
+        {
+          "id": 70615,
+          "name": "Rodger Bumpass",
+          "character": "Squidward (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/lGQkw6adxqB6Hcm7VK8nVHbKupe.jpg"
+        },
+        {
+          "id": 6574,
+          "name": "Clancy Brown",
+          "character": "Mr. Krabs (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg"
+        },
+        {
+          "id": 78799,
+          "name": "Carolyn Lawrence",
+          "character": "Sandy Cheeks (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/vHycxQTs8EuyFdFJNww15xXB5lT.jpg"
+        },
+        {
+          "id": 80634,
+          "name": "Mary Jo Catlett",
+          "character": "Mrs. Puff (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/nHDeiQ5jwx0M8HtGgki8ZEsmUQo.jpg"
+        },
+        {
+          "id": 188229,
+          "name": "Mr. Lawrence",
+          "character": "Plankton / Larry the Lobster (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/gWFgxlREzbaPPdWsQZSCdjrFozy.jpg"
+        },
+        {
+          "id": 17414,
+          "name": "Jill Talley",
+          "character": "Karen Plankton (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/x0r43qyI9KNEyb5RsF0MckqxgfM.jpg"
+        },
+        {
+          "id": 24358,
+          "name": "Lori Alan",
+          "character": "Pearl Krabs (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cavATg4fX0zAl2MHwlt1IZei7EI.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "r9L4AseD-aA",
+        "name": "\"SpongeBob SquarePants\" Theme Song (NEW HD) | Episode Opening Credits | Nick Animation"
+      }
+    },
+    {
+      "id": "tmdb-tv-40075",
+      "title": "Gravity Falls",
+      "type": "series",
+      "description": "Los hermanos mellizos Dipper y Mabel Pines tienen una aventura inesperada cuando pasan el verano ayudando a su tío abuelo Stan a atravesar una trampa turística en la misteriosa ciudad de Gravity Falls, Oregon.",
+      "year": 2012,
+      "releaseDate": "2012-06-15",
+      "rating": "AA",
+      "durationOrSeasons": "2 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 20
+        },
+        {
+          "number": 2,
+          "episodeCount": 20
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 8.624,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Comedia",
+        "Misterio",
+        "Familia"
+      ],
+      "cast": [
+        "Jason Ritter",
+        "Kristen Schaal",
+        "Alex Hirsch",
+        "Linda Cardellini"
+      ],
+      "director": "Alex Hirsch",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "castMembers": [
+        {
+          "id": 50095,
+          "name": "Jason Ritter",
+          "character": "Dipper Pines (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9i4YvUpSlQDzH0U8y5FWXQkaAGf.jpg"
+        },
+        {
+          "id": 109869,
+          "name": "Kristen Schaal",
+          "character": "Mabel Pines (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/s3LSHVTx8gxHP2twYsXEGa8JbLl.jpg"
+        },
+        {
+          "id": 1254995,
+          "name": "Alex Hirsch",
+          "character": "Grunkle Stan / Soos Ramirez / Bill Cipher / Old Man McGucket (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/pGoKJKbqI3AwcmQkmEKG9jBXdcw.jpg"
+        },
+        {
+          "id": 1817,
+          "name": "Linda Cardellini",
+          "character": "Wendy Corduroy (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bcycvynDprC1rrhBNrnBjn5uOUd.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "bdoDOvQHOWk",
+        "name": "Gravity Falls Trailer | Disney Channel Oficial"
+      }
+    },
+    {
+      "id": "tmdb-tv-1877",
+      "title": "Phineas y Ferb",
+      "type": "series",
+      "description": "En el pequeño pueblo de Danville, Phineas y Ferb, dos medio hermanos, se dedican a buscar una idea novedosa y excitante para disfrutar más las vacaciones.",
+      "year": 2007,
+      "releaseDate": "2007-08-17",
+      "rating": "A",
+      "durationOrSeasons": "6 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 47
+        },
+        {
+          "number": 2,
+          "episodeCount": 66
+        },
+        {
+          "number": 3,
+          "episodeCount": 62
+        },
+        {
+          "number": 4,
+          "episodeCount": 48
+        },
+        {
+          "number": 5,
+          "episodeCount": 38
+        },
+        {
+          "number": 6,
+          "episodeCount": 3
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.883,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Sci-Fi & Fantasy"
+      ],
+      "cast": [
+        "Vincent Martella",
+        "Ashley French",
+        "Alyson Stoner",
+        "David Errigo Jr.",
+        "Maulik Pancholy"
+      ],
+      "director": "Dan Povenmire, Jeff 'Swampy' Marsh",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "castMembers": [
+        {
+          "id": 188024,
+          "name": "Vincent Martella",
+          "character": "Phineas Flynn (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9vcbTBhKHsGrbZKEg4w9nFBWeQ6.jpg"
+        },
+        {
+          "id": 67600,
+          "name": "Ashley French",
+          "character": "Candace Flynn (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/ot6ib67jxvKVG1JCBl0ROPGtdeP.jpg"
+        },
+        {
+          "id": 58965,
+          "name": "Alyson Stoner",
+          "character": "Isabella Garcia-Shapiro (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oIjU19kaJv2laaYnAHemghHfyPh.jpg"
+        },
+        {
+          "id": 1661268,
+          "name": "David Errigo Jr.",
+          "character": "Ferb Fletcher (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg"
+        },
+        {
+          "id": 1214403,
+          "name": "Maulik Pancholy",
+          "character": "Baljeet Tjinder (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/89zHn7lNQEOfmOzv8A3LW3Gwqwm.jpg"
+        },
+        {
+          "id": 197285,
+          "name": "Bobby Gaylor",
+          "character": "Buford Van Stomm (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cnquuxR4N1JYPCYIgzFk5Ajdxxs.jpg"
+        },
+        {
+          "id": 104644,
+          "name": "Dan Povenmire",
+          "character": "Dr. Heinz Doofenshmirtz (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jl42I66vZgly7vTfi660VEipuDn.jpg"
+        },
+        {
+          "id": 567615,
+          "name": "Jeff 'Swampy' Marsh",
+          "character": "Major Francis Monogram (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bbJufeLLpO3bs8V4cslz6ttNqEY.jpg"
+        },
+        {
+          "id": 86905,
+          "name": "Caroline Rhea",
+          "character": "Linda Flynn-Fletcher (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/mlZbWfwoGkoGlbDhOscfo9f0jT4.jpg"
+        },
+        {
+          "id": 23680,
+          "name": "Dee Bradley Baker",
+          "character": "Perry the Platypus / Dr. Diminutive (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "NkQrKxTFARM",
+        "name": "Phineas and Ferb Theme Song 🎶 |  Disney Channel"
+      }
+    },
+    {
+      "id": "tmdb-tv-79061",
+      "title": "El Mundo de Craig",
+      "type": "series",
+      "description": "Craig y sus dos mejores amigos, Kelsey y JP, viven toda clase de aventuras en un mundo en el que sólo existen niños y en el que se suceden acontecimientos inimaginables por doquier.",
+      "year": 2018,
+      "releaseDate": "2018-03-30",
+      "rating": "AA",
+      "durationOrSeasons": "6 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 40
+        },
+        {
+          "number": 2,
+          "episodeCount": 38
+        },
+        {
+          "number": 3,
+          "episodeCount": 36
+        },
+        {
+          "number": 4,
+          "episodeCount": 40
+        },
+        {
+          "number": 5,
+          "episodeCount": 8
+        },
+        {
+          "number": 6,
+          "episodeCount": 10
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 8.125,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Comedia",
+        "Kids"
+      ],
+      "cast": [
+        "Philip Solomon",
+        "H. Michael Croner",
+        "Noël Wells"
+      ],
+      "director": "Matt Burnett, Ben Levin",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
+      "castMembers": [
+        {
+          "id": 2084819,
+          "name": "Philip Solomon",
+          "character": "Craig Williams (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/oYTDn0qoKvo9rtHANY9X1N26E52.jpg"
+        },
+        {
+          "id": 1465278,
+          "name": "H. Michael Croner",
+          "character": "John 'J.P' Paul (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/9QyfK6baeazngIuItoU4AmdGcPB.jpg"
+        },
+        {
+          "id": 1011210,
+          "name": "Noël Wells",
+          "character": "Kelsey / Mortimor (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/uH5VVl1glyuMJJBXCqg2CLwWhVR.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "0jejH4VKT-I",
+        "name": "MONSTRUO DE PELÍCULA | EL MUNDO DE CRAIG | CARTOON NETWORK"
+      }
+    },
+    {
+      "id": "tmdb-tv-111474",
+      "title": "La Casa de Muñecas de Gabby",
+      "type": "series",
+      "description": "Únete a Gabby y a Pandy Patas en esta serie de aventuras animadas.",
+      "year": 2021,
+      "releaseDate": "2021-01-05",
+      "rating": "AA",
+      "durationOrSeasons": "14 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 10
+        },
+        {
+          "number": 2,
+          "episodeCount": 8
+        },
+        {
+          "number": 3,
+          "episodeCount": 7
+        },
+        {
+          "number": 4,
+          "episodeCount": 8
+        },
+        {
+          "number": 5,
+          "episodeCount": 6
+        },
+        {
+          "number": 6,
+          "episodeCount": 6
+        },
+        {
+          "number": 7,
+          "episodeCount": 6
+        },
+        {
+          "number": 8,
+          "episodeCount": 7
+        },
+        {
+          "number": 9,
+          "episodeCount": 6
+        },
+        {
+          "number": 10,
+          "episodeCount": 6
+        },
+        {
+          "number": 11,
+          "episodeCount": 6
+        },
+        {
+          "number": 12,
+          "episodeCount": 5
+        },
+        {
+          "number": 13,
+          "episodeCount": 5
+        },
+        {
+          "number": 14,
+          "episodeCount": 4
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.968,
+      "qualityBadges": [],
+      "genres": [
+        "Kids",
+        "Comedia",
+        "Animación",
+        "Sci-Fi & Fantasy"
+      ],
+      "cast": [
+        "Laila Lockhart Kraner"
+      ],
+      "director": "Traci Paige Johnson, Jennifer Twomey",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/qR4tS0urUUaFh6mlRhVUkDZGN5j.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/qR4tS0urUUaFh6mlRhVUkDZGN5j.jpg",
+      "castMembers": [
+        {
+          "id": 2813849,
+          "name": "Laila Lockhart Kraner",
+          "character": "Gabby (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/u2RWkClDiijAZmXRl274gnv41mR.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "PphSYbaqUk8",
+        "name": "GABBY'S DOLLHOUSE | Season 1 Trailer | NETFLIX"
+      }
+    },
+    {
+      "id": "tmdb-tv-63401",
+      "title": "Escandalosos",
+      "type": "series",
+      "description": "Tres hermanos osos tratan torpemente de encontrar su lugar en una sociedad civilizada, ya sea buscando comida, tratando de hacer amigos humanos o intentando hacerse famosos en Internet.",
+      "year": 2015,
+      "releaseDate": "2015-08-24",
+      "rating": "AA",
+      "durationOrSeasons": "4 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 25
+        },
+        {
+          "number": 2,
+          "episodeCount": 23
+        },
+        {
+          "number": 3,
+          "episodeCount": 47
+        },
+        {
+          "number": 4,
+          "episodeCount": 43
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.733,
+      "qualityBadges": [],
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Kids"
+      ],
+      "cast": [
+        "Eric Edelstein",
+        "Demetri Martin",
+        "Bobby Moynihan"
+      ],
+      "director": "Daniel Chong",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
+      "castMembers": [
+        {
+          "id": 59297,
+          "name": "Eric Edelstein",
+          "character": "Grizzly (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/d1ng4kzNijFQ8DSQWeU5P6XDgmA.jpg"
+        },
+        {
+          "id": 84075,
+          "name": "Demetri Martin",
+          "character": "Ice Bear (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/poesoCgSdYtCFEqWbrh6499qOac.jpg"
+        },
+        {
+          "id": 452205,
+          "name": "Bobby Moynihan",
+          "character": "Panda (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/gOvwNz5joi5yWJ7dAhuF8WA2aas.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "Pc7_-y4g2Lc",
+        "name": "We Bare Bears (Volume 1): Viral Video - Official Trailer"
+      }
+    },
+    {
+      "id": "tmdb-tv-35094",
+      "title": "Aventuras con los Kratt",
+      "type": "series",
+      "description": "Wild Kratts es una serie de televisión dirigida a niños entre los 5 y los 8 años de edad, que transforma a los hermanos Kratt (aventureros y reconocidos zoólogos creadores de la famosa y premiada serie Zoboomafoo) en la versión animada de ellos mismos. En todos los episodios, Chris y Martin Kratt emprenden una misión para salvar a los animales de la tierra de los malvados Zach Varmitech, Donita Donata y el chef Gourmond.",
+      "year": 2011,
+      "releaseDate": "2011-01-03",
+      "rating": "AA",
+      "durationOrSeasons": "7 temporadas",
+      "seasons": [
+        {
+          "number": 1,
+          "episodeCount": 40
+        },
+        {
+          "number": 2,
+          "episodeCount": 26
+        },
+        {
+          "number": 3,
+          "episodeCount": 26
+        },
+        {
+          "number": 4,
+          "episodeCount": 25
+        },
+        {
+          "number": 5,
+          "episodeCount": 18
+        },
+        {
+          "number": 6,
+          "episodeCount": 18
+        },
+        {
+          "number": 7,
+          "episodeCount": 18
+        }
+      ],
+      "matchRate": 0,
+      "voteAverage": 7.5,
+      "qualityBadges": [],
+      "genres": [
+        "Familia",
+        "Animación",
+        "Comedia"
+      ],
+      "cast": [
+        "Chris Kratt",
+        "Martin Kratt",
+        "Athena Karkanis",
+        "Jonathan Malen",
+        "Heather Bambrick"
+      ],
+      "director": "Martin Kratt, Chris Kratt",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/lQ1WqzCSyjH3Zhe11776cnP7ESO.jpg",
+      "thumbnailUrl": "https://image.tmdb.org/t/p/w780/lQ1WqzCSyjH3Zhe11776cnP7ESO.jpg",
+      "castMembers": [
+        {
+          "id": 1218591,
+          "name": "Chris Kratt",
+          "character": "Chris",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/jESEsfv2IzPsGz3fCqGUp9cEUCw.jpg"
+        },
+        {
+          "id": 1221322,
+          "name": "Martin Kratt",
+          "character": "Martin",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/76KUUiWL6wToNzTHj1lzzDPoKmu.jpg"
+        },
+        {
+          "id": 51037,
+          "name": "Athena Karkanis",
+          "character": "Aviva Corcovado (voice)",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bxKJJWXfnTfWVpsD5Y5H8g4vFUq.jpg"
+        },
+        {
+          "id": 116638,
+          "name": "Jonathan Malen",
+          "character": "Jimmy Z",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/bsWMNVDkwzPO8vSxnZJEDokucLv.jpg"
+        },
+        {
+          "id": 1253227,
+          "name": "Heather Bambrick",
+          "character": "Koki",
+          "imageUrl": "https://image.tmdb.org/t/p/w185/cOwVylosDBn2Abtmjof2C15JnNO.jpg"
+        }
+      ],
+      "youtubeTrailer": {
+        "key": "HWMfhPbJwf4",
+        "name": "EPIC! Creature Abilities | Wild Kratts"
+      }
+    }
+  ]
+}

@@ -23,9 +23,13 @@ const navigation = [
   ['inicio', 'Inicio'], ['cine', 'Cine'], ['colecciones', 'Colecciones'], ['peliculas', 'Películas'],
   ['series', 'Series'], ['anime', 'Anime'], ['milista', 'Mi Lista'],
 ];
+const kidsNavigation = [
+  ['inicio', 'Inicio'], ['colecciones', 'Para descubrir'], ['peliculas', 'Películas'],
+  ['series', 'Series'], ['milista', 'Mi Lista'],
+];
 
 export function Navbar({ onSearch, searchValue, genre, genres, onGenre, myListCount, profile, account, onProfileChange, onHistory, onLogout }: NavbarProps) {
-  const links = navigation.filter(([id]) => profile === 'adult' || (id !== 'cine' && id !== 'anime'));
+  const links = profile === 'kids' ? kidsNavigation : navigation;
   const [isScrolled, setIsScrolled] = useState(false);
   const [panel, setPanel] = useState<'menu' | 'search' | null>(null);
   const root = useRef<HTMLElement>(null);

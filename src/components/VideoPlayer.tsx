@@ -6,7 +6,7 @@ import { YoutubeTrailer } from './YoutubeTrailer';
 
 interface VideoPlayerProps { movie: Movie; episode?: EpisodeSelection; onBack: () => void; }
 
-export function VideoPlayer({ movie, episode, onBack, useTmdb }: VideoPlayerProps & { useTmdb: boolean }) {
+export function VideoPlayer({ movie, episode, onBack, useTmdb, kidsProfile }: VideoPlayerProps & { useTmdb: boolean; kidsProfile: boolean }) {
   const { movie: details, loading } = useMovieDetails(useTmdb && !movie.youtubeTrailer ? movie.id : undefined, useTmdb);
   const current = details ?? movie;
   const [youtubeUnavailable, setYoutubeUnavailable] = useState(false);
@@ -42,7 +42,7 @@ export function VideoPlayer({ movie, episode, onBack, useTmdb }: VideoPlayerProp
         else void screen.current?.requestFullscreen?.().catch(() => {});
       }}><Maximize size={18} /></button>
     </header>
-    {trailer ? <YoutubeTrailer videoKey={trailer.key} title={current.title} backdropUrl={current.backdropUrl} fillScreen controlsVisible={visible} onUnavailable={handleYoutubeUnavailable} /> : <p role="status" className="my-auto text-center">Cargando tráiler…</p>}
+    {trailer ? <YoutubeTrailer videoKey={trailer.key} title={current.title} backdropUrl={current.backdropUrl} fillScreen controlsVisible={visible} kidsProfile={kidsProfile} onUnavailable={handleYoutubeUnavailable} /> : <p role="status" className="my-auto text-center">Cargando tráiler…</p>}
   </div>;
 }
 

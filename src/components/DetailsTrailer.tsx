@@ -3,15 +3,17 @@ import { Volume2, VolumeX } from 'lucide-react';
 import type { Movie } from '../types/movie';
 import { YoutubeTrailer } from './YoutubeTrailer';
 
-export function DetailsTrailer({ movie }: { movie: Movie }) {
+export function DetailsTrailer({ movie, kidsProfile }: { movie: Movie; kidsProfile: boolean }) {
   const [youtubeUnavailable, setYoutubeUnavailable] = useState(false);
   const handleUnavailable = useCallback(() => setYoutubeUnavailable(true), []);
   if (movie.youtubeTrailer && !youtubeUnavailable) {
-    return <YoutubeTrailer videoKey={movie.youtubeTrailer.key} title={movie.title} backdropUrl={movie.backdropUrl} blendWithDetails onUnavailable={handleUnavailable} />;
+    return <YoutubeTrailer videoKey={movie.youtubeTrailer.key} title={movie.title} backdropUrl={movie.backdropUrl} blendWithDetails kidsProfile={kidsProfile} onUnavailable={handleUnavailable} />;
   }
   return <>
     <LocalTrailer movie={movie} />
-    {youtubeUnavailable && movie.youtubeTrailer && !movie.trailerUrl && <a href={`https://www.youtube.com/watch?v=${movie.youtubeTrailer.key}`} target="_blank" rel="noopener noreferrer" className="mx-4 mt-3 inline-block text-sm font-semibold underline">Abrir tráiler en YouTube</a>}
+    {youtubeUnavailable && movie.youtubeTrailer && !movie.trailerUrl && (kidsProfile
+      ? <p role="status" className="mx-4 mt-3 text-sm text-neutral-300">El avance no está disponible en este momento.</p>
+      : <a href={`https://www.youtube.com/watch?v=${movie.youtubeTrailer.key}`} target="_blank" rel="noopener noreferrer" className="mx-4 mt-3 inline-block text-sm font-semibold underline">Abrir tráiler en YouTube</a>)}
   </>;
 }
 

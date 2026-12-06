@@ -4,7 +4,8 @@
 
 El frontend de Next.js usa `fetch()` para consultar la API de Node.js y Express.
 PostgreSQL guarda el catálogo, las cuentas, las sesiones, las listas, las compras
-y las membresías. La instantánea inicial reúne 100 títulos.
+y las membresías. La instantánea inicial reúne 130 títulos, incluidos 30
+seleccionados para el perfil Kids.
 
 ![Representación visual de StreamFlix en escritorio, tablet y móvil](public/streamflix.png)
 
@@ -22,6 +23,9 @@ y las membresías. La instantánea inicial reúne 100 títulos.
 - Reproductor con volumen, progreso y pantalla completa.
 - Cuentas con registro, inicio y cierre de sesión. Mi Lista se guarda por cuenta y perfil.
 - PIN parental para volver al perfil Adulto. Express aplica las restricciones de la sesión Kids.
+- 15 películas y 15 series para Kids con clasificación mexicana AA o A. La selección se guarda en [`db/kids-catalog.json`](db/kids-catalog.json) y se importa con `npm run db:seed`.
+- Inicio de Kids con **Para descubrir** dedicado a *El viaje de Chihiro* y *Nuestro planeta*, seguido de cuatro filas de películas y series por temática.
+- Kids incluye avances en la ficha y en el reproductor. Las fichas muestran clasificación, sinopsis y reparto, y las series con ficha local pueden consultar los episodios de sus temporadas registradas.
 - Compra simulada individual para películas de Solo en cine. Los planes mensual y anual son opcionales al registrarse y también están disponibles dentro del catálogo.
 - Tráilers de Solo en cine disponibles en la ficha antes de comprar, e historial privado en el menú de perfil.
 - Sección de plataformas externas antes de Mi Lista, disponible en el perfil Adulto.
@@ -77,7 +81,8 @@ alguna sinopsis en español de México, se buscan las de esa temporada en españ
 España y, si hace falta, en inglés.
 En **Dónde ver en México**, las opciones enlazan al título verificado o a la búsqueda
 o página oficial de la plataforma. TMDB proporciona el enlace que reúne todas las
-opciones disponibles.
+opciones disponibles. En Kids, Express consulta la disponibilidad únicamente para
+los títulos autorizados del catálogo local.
 
 Express reutiliza las peticiones simultáneas y guarda respuestas en memoria durante
 12 horas para estrenos y búsquedas, 24 horas para fichas y temporadas y siete días
@@ -89,6 +94,10 @@ PostgreSQL sigue siendo el origen del catálogo inicial. La búsqueda local sigu
 disponible si falta la credencial o falla el servicio externo. El pie muestra el logo
 y el aviso de [atribución de TMDB](https://developer.themoviedb.org/docs/faq). Las plataformas se acreditan a
 [JustWatch](https://developer.themoviedb.org/reference/movie-watch-providers).
+
+La selección Kids usa fichas locales importadas con clasificaciones de México.
+La actualización del catálogo general evita duplicar estos títulos y conserva
+esta selección.
 
 **Solo en cine** usa una instantánea guardada en `db/tmdb-catalog.json`. Incluye
 películas con un estreno reciente en cines de México y sin oferta digital en México

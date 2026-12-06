@@ -71,7 +71,13 @@ app.get('/api/catalog/titles/:id', async (request, response) => {
   } else {
     movie = await loadTitle(db, id);
     if (movie && !allowsTitle(movie, request.session)) return response.status(404).json({ error: 'Título no disponible para este perfil.' });
-    if (movie && !kids && (movie.cinemaOnly || request.query.source === 'all') && tmdb.enabled) {
+    if (movie && kids) {
+      const externalId = movie.tmdbId ?? tmdbIdFor(id);
+      if (/^tmdb-(movie|tv)-[1-9]\d{0,9}$/.test(externalId)) {
+        movie.tmdbId = externalId;
+        if (tmdb.enabled) movie.availability = await tmdb.providers(externalId).catch(() => undefined);
+      }
+    } else if (movie && (movie.cinemaOnly || request.query.source === 'all') && tmdb.enabled) {
       const external = await tmdb.title(movie.tmdbId ?? tmdbIdFor(id)).catch(() => null);
       if (external) {
         const { tmdbId, availability, youtubeTrailer, castMembers, seasons, durationOrSeasons } = external;
@@ -86,14 +92,24 @@ app.get('/api/catalog/titles/:id', async (request, response) => {
 });
 
 app.get('/api/catalog/titles/:id/seasons/:number', async (request, response) => {
-  if (request.session?.profile === 'kids') return response.status(404).json({ error: 'Temporada no disponible para este perfil.' });
   const { id, number } = request.params;
-  const externalId = tmdbIdFor(id);
-  if (!/^tmdb-tv-[1-9]\d{0,9}$/.test(externalId) || !/^[1-9]\d{0,2}$/.test(number)) {
+  if (!/^[a-z0-9-]{1,100}$/.test(id) || !/^[1-9]\d{0,2}$/.test(number)) {
+    return response.status(400).json({ error: 'Serie o temporada inválida.' });
+  }
+  const season = Number(number);
+  let externalId = tmdbIdFor(id);
+  if (request.session?.profile === 'kids') {
+    const movie = await loadTitle(db, id);
+    if (movie?.type !== 'series' || !allowsTitle(movie, request.session) || !movie.seasons?.some((item) => item.number === season)) {
+      return response.status(404).json({ error: 'Temporada no disponible para este perfil.' });
+    }
+    externalId = movie.tmdbId ?? externalId;
+  }
+  if (!/^tmdb-tv-[1-9]\d{0,9}$/.test(externalId)) {
     return response.status(400).json({ error: 'Serie o temporada inválida.' });
   }
   try {
-    const episodes = await tmdb.season(externalId, Number(number));
+    const episodes = await tmdb.season(externalId, season);
     if (!episodes) return response.status(404).json({ error: 'Temporada no encontrada.' });
     if (!request.sessionHash) response.set('Cache-Control', 'private, max-age=900');
     response.json(episodes);

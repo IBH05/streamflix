@@ -58,10 +58,11 @@ interface Props {
   blendWithDetails?: boolean;
   fillScreen?: boolean;
   controlsVisible?: boolean;
+  kidsProfile?: boolean;
   onUnavailable: () => void;
 }
 
-export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails = false, fillScreen = false, controlsVisible = true, onUnavailable }: Props) {
+export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails = false, fillScreen = false, controlsVisible = true, kidsProfile = false, onUnavailable }: Props) {
   const viewport = useRef<HTMLDivElement>(null);
   const mount = useRef<HTMLDivElement>(null);
   const player = useRef<YoutubePlayer | null>(null);
@@ -69,6 +70,7 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
   const [ready, setReady] = useState(false);
   const [muted, setMuted] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [ended, setEnded] = useState(false);
 
   useEffect(() => {
     if (!viewport.current) return;
@@ -90,6 +92,7 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
     setReady(false);
     setMuted(false);
     setPlaying(false);
+    setEnded(false);
 
     const url = new URL(`https://www.youtube-nocookie.com/embed/${videoKey}`);
     url.search = new URLSearchParams({ controls: '0', playsinline: '1', fs: '0', rel: '0', enablejsapi: '1', origin: window.location.origin }).toString();
@@ -98,6 +101,12 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
     frame.title = `Tráiler de ${title}`;
     frame.allow = 'autoplay; encrypted-media; picture-in-picture';
     frame.className = 'block h-full w-full border-0';
+    if (kidsProfile) {
+      frame.allow = 'autoplay; encrypted-media';
+      frame.tabIndex = -1;
+      frame.setAttribute('aria-hidden', 'true');
+      frame.classList.add('pointer-events-none');
+    }
     container.append(frame);
 
     const fail = () => { if (!disposed) onUnavailable(); };
@@ -121,7 +130,9 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
           target.playVideo();
         },
         onStateChange: ({ data }) => {
-          if (!disposed && (data === 0 || data === 1 || data === 2)) setPlaying(data === 1);
+          if (disposed) return;
+          if (data === 0 || data === 1 || data === 2) setPlaying(data === 1);
+          if (data === 0 || data === 1) setEnded(data === 0);
         },
         onError: fail,
       } });
@@ -134,7 +145,7 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
       if (instance) instance.destroy();
       frame.remove();
     };
-  }, [started, videoKey, title, onUnavailable]);
+  }, [started, videoKey, title, kidsProfile, onUnavailable]);
 
   const toggleAudio = () => {
     if (!player.current) return;
@@ -148,9 +159,12 @@ export function YoutubeTrailer({ videoKey, title, backdropUrl, blendWithDetails 
     <div ref={viewport} className={`relative min-h-[200px] w-full ${fillScreen ? 'flex-1' : 'aspect-video'}`}>
       {!started && backdropUrl && <img src={backdropUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />}
       <div ref={mount} className="absolute inset-0" />
+      {kidsProfile && ended && <div aria-hidden="true" className="absolute inset-0 bg-black">
+        {backdropUrl && <img src={backdropUrl} alt="" className="h-full w-full object-cover" />}
+      </div>}
     </div>
     {(ready || blendWithDetails || fillScreen) && <div className={`flex min-h-11 shrink-0 justify-end gap-1 px-3 py-1 transition-opacity duration-150 focus-within:opacity-100 ${controlsVisible ? 'opacity-100' : 'opacity-0'} ${blendWithDetails ? 'bg-gradient-to-b from-black to-[#101010]' : ''}`}>
-      {ready && blendWithDetails && <button type="button" aria-label={playing ? 'Pausar tráiler' : 'Reproducir tráiler'} onClick={() => {
+      {ready && (blendWithDetails || kidsProfile) && <button type="button" aria-label={playing ? 'Pausar tráiler' : 'Reproducir tráiler'} onClick={() => {
         if (playing) player.current?.pauseVideo();
         else player.current?.playVideo();
       }} className="rounded-md p-2 text-neutral-300 hover:bg-white/10 hover:text-white">

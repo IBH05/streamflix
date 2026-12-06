@@ -185,13 +185,13 @@ export function HeroBanner({
         </p>
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
-          <button
+          {(localTrailer || movie.youtubeTrailer) && <button
             onClick={() => onPlay(movie)}
             className="flex min-h-12 items-center gap-2 rounded-full bg-white px-5 py-3 font-heading text-sm font-extrabold text-black shadow-[0_8px_25px_rgba(255,255,255,0.25)] transition hover:bg-gray-200 sm:px-8 sm:text-base"
           >
             <Play size={22} className="shrink-0 fill-current" aria-hidden="true" />
             Reproducir
-          </button>
+          </button>}
 
           <button
             onClick={() => onMoreInfo(movie)}

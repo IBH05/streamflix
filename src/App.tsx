@@ -18,6 +18,7 @@ import { WelcomePage } from './components/WelcomePage';
 import PlatformsBanner from './components/PlatformsBanner';
 import type { EpisodeSelection, Movie } from './types/movie';
 import { canWatch, type Profile } from './data/profiles';
+import { kidsSections } from './data/kids-sections';
 
 const welcomeTrailerIds = ['star-wars-episodio-3', 'nuestro-planeta', 'jujutsu-kaisen'];
 
@@ -99,6 +100,7 @@ function CatalogApp({ catalog, replaceAccount, updateAccount }: {
     ...section,
     movies: catalog.titles.filter(({ sectionId, movie }) => sectionId === section.id && canWatch(movie, profile)).map(({ movie }) => movie),
   }));
+  const kidsRows = profile === 'kids' ? kidsSections(visibleMovies) : null;
   const ranking = catalog.titles.flatMap(({ movie, rank }) => rank === null ? [] : [{ movie, rank }])
     .sort((a, b) => a.rank - b.rank).map(({ movie }) => movie);
   const visibleRanking = ranking.filter((movie) => canWatch(movie, profile));
@@ -201,7 +203,7 @@ function CatalogApp({ catalog, replaceAccount, updateAccount }: {
         await replaceAccount(updated).catch(() => setAccountError('La sesión está abierta. Recarga la página para actualizar el catálogo.'));
       }} /> : <>
       <Navbar onSearch={setSearchQuery} genre={genre} genres={genres} onGenre={setGenre} searchValue={searchQuery} myListCount={activeFavorites.length} profile={profile} account={account} onProfileChange={changeProfile} onHistory={() => setShowHistory(true)} onLogout={logout} key={profile} />
-      {videoMovie && canWatch(videoMovie, profile) && <VideoPlayer key={videoMovie.id} movie={videoMovie} episode={videoEpisode} useTmdb={useTmdb} onBack={closeVideo} />}
+      {videoMovie && canWatch(videoMovie, profile) && <VideoPlayer key={videoMovie.id} movie={videoMovie} episode={videoEpisode} useTmdb={useTmdb} kidsProfile={profile === 'kids'} onBack={closeVideo} />}
       {searchKey ? (
         <main className="flex-1 px-4 pb-20 pt-40 md:px-12">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
@@ -215,14 +217,14 @@ function CatalogApp({ catalog, replaceAccount, updateAccount }: {
         </main>
       ) : (
         <>
-          <HeroCarousel key={profile} movies={profile === 'kids' ? visibleMovies : featured} ranking={ranking} paused={Boolean(videoMovie || selectedMovie)} favorites={activeFavorites} onPlay={playMovie} onMoreInfo={showDetails} onToggleFavorite={toggleFavorite} />
+          <HeroCarousel key={profile} movies={kidsRows?.[0].movies ?? featured} ranking={ranking} paused={Boolean(videoMovie || selectedMovie)} favorites={activeFavorites} onPlay={playMovie} onMoreInfo={showDetails} onToggleFavorite={toggleFavorite} />
           <main className="relative z-10 -mt-8 flex min-w-0 flex-col gap-8 px-4 pb-20 md:-mt-12 md:gap-10 md:px-12">
             {useTmdb && <ContentRow id="estrenos" title="Estrenos" movies={premieres.filter(({ id }) => !cinemaIds.has(id))} onMoreInfo={showDetails} favorites={activeFavorites} onToggleFavorite={toggleFavorite} />}
-            {sections.map(({ id, category, movies }) => <Fragment key={id}>
+            {(kidsRows ?? sections).map(({ id, category, movies }) => <Fragment key={id}>
               {movies.length > 0 && (id === 'anime'
                 ? <RankedRow id={id} title={category} movies={movies} onMoreInfo={showDetails} />
                 : <ContentRow title={category} movies={movies} id={id} onMoreInfo={showDetails} favorites={activeFavorites} onToggleFavorite={toggleFavorite} onBuy={openCheckout} onPlans={id === 'cine' && profile === 'adult' ? () => setMembershipFlow('catalog') : undefined} />)}
-              {id === 'colecciones' && visibleRanking.length > 0 && <RankedRow title="Top 10 en Películas y Series" movies={visibleRanking} onMoreInfo={showDetails} />}
+              {profile === 'adult' && id === 'colecciones' && visibleRanking.length > 0 && <RankedRow title="Top 10 en Películas y Series" movies={visibleRanking} onMoreInfo={showDetails} />}
             </Fragment>)}
             {profile === 'adult' && <PlatformsBanner />}
             {activeFavorites.length > 0 ? <ContentRow title={`Mi Lista (${activeFavorites.length})`} movies={activeFavorites} id="milista" onMoreInfo={showDetails} favorites={activeFavorites} onToggleFavorite={toggleFavorite} /> : <section id="milista" className="rounded-xl border border-white/10 p-6"><h2 className="font-heading text-lg font-bold">Mi Lista</h2><p className="mt-2 text-sm text-neutral-400">Añade tus favoritos para encontrarlos aquí.</p></section>}
@@ -237,7 +239,7 @@ function CatalogApp({ catalog, replaceAccount, updateAccount }: {
         </div>
         <p className="mx-auto mt-2 max-w-lg text-xs leading-relaxed text-neutral-400">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
       </footer>}
-      {selectedMovie && <MovieDetailsModal key={selectedMovie.id} title={selectedMovie.title} movie={detailMovie && canWatch(detailMovie, profile) ? detailMovie : null} loading={detailLoading} useTmdb={useTmdb} onClose={closeDetails} onPlay={(movie, episode) => { closeDetails(); playMovie(movie, episode); }} isFavorite={isFavorite(detailMovie)} onToggleFavorite={toggleFavorite}
+      {selectedMovie && <MovieDetailsModal key={selectedMovie.id} title={selectedMovie.title} movie={detailMovie && canWatch(detailMovie, profile) ? detailMovie : null} loading={detailLoading} useTmdb={useTmdb} kidsProfile={profile === 'kids'} tmdbEnabled={catalog.tmdbEnabled} onClose={closeDetails} onPlay={(movie, episode) => { closeDetails(); playMovie(movie, episode); }} isFavorite={isFavorite(detailMovie)} onToggleFavorite={toggleFavorite}
         purchased={Boolean(detailMovie?.cinemaOnly && ownsTitle(detailMovie))} cinemaAccess={Boolean(detailMovie?.cinemaOnly && canPlayCinema(detailMovie))}
         canBuy={Boolean(detailMovie && canBuyTitle(detailMovie))} individualPrice={catalog.cinemaPrices.individual} onBuy={openCheckout} />}
       </>}

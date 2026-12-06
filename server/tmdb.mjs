@@ -170,12 +170,12 @@ export function createTmdbClient({ token, key }) {
 
   return {
     enabled,
-    async catalogSeries() {
+    async catalogSeries(excludedIds = []) {
       if (!enabled) throw new Error('Configura TMDB para actualizar las series.');
-      const originals = new Set(localIds.values());
+      const excluded = new Set([...localIds.values(), ...excludedIds]);
       const list = async (params) => {
         const payload = await request('/discover/tv', { include_adult: 'false', ...params }, day);
-        const candidates = (payload?.results ?? []).filter(({ id, adult }) => !adult && !originals.has(`tmdb-tv-${id}`));
+        const candidates = (payload?.results ?? []).filter(({ id, adult }) => !adult && !excluded.has(`tmdb-tv-${id}`));
         return (await mapResults(candidates, 'tv')).slice(0, 10);
       };
       const [series, anime] = await Promise.all([
@@ -185,16 +185,16 @@ export function createTmdbClient({ token, key }) {
       if (series.length !== 10 || anime.length !== 10) throw new Error('TMDB no devolvió suficientes series o anime.');
       return { series, anime };
     },
-    async catalogMovies() {
+    async catalogMovies(excludedIds = []) {
       if (!enabled) throw new Error('Configura TMDB para actualizar el catálogo.');
       const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Mexico_City', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
       const recent = new Date(Date.parse(today) - 28 * day).toISOString().slice(0, 10);
-      const originals = new Set(localIds.values());
+      const excluded = new Set([...localIds.values(), ...excludedIds]);
       const theatrical = await request('/discover/movie', {
         region, 'release_date.gte': recent, 'release_date.lte': today, with_release_type: '2|3', sort_by: 'popularity.desc',
       }, 12 * hour);
       const cinema = [];
-      const candidates = (theatrical?.results ?? []).filter(({ adult, id }) => !adult && !originals.has(`tmdb-movie-${id}`));
+      const candidates = (theatrical?.results ?? []).filter(({ adult, id }) => !adult && !excluded.has(`tmdb-movie-${id}`));
       for (let index = 0; index < candidates.length && cinema.length < 10; index += 4) {
         const verified = await Promise.all(candidates.slice(index, index + 4).map(async (movie) => {
           const data = await request(`/movie/${movie.id}/watch/providers`, {}, day);
@@ -209,7 +209,7 @@ export function createTmdbClient({ token, key }) {
           sort_by: 'vote_count.desc', 'primary_release_date.lte': `${Number(today.slice(0, 4)) - 1}-12-31`, page: String(page),
         }, day);
         for (const movie of data?.results ?? []) {
-          if (!movie.adult && !originals.has(`tmdb-movie-${movie.id}`) && !exclusive.has(movie.id)) movies.set(movie.id, movie);
+          if (!movie.adult && !excluded.has(`tmdb-movie-${movie.id}`) && !exclusive.has(movie.id)) movies.set(movie.id, movie);
         }
       }
       const [catalog, cinemaMovies] = await Promise.all([mapResults([...movies.values()], 'movie'), mapResults(cinema, 'movie')]);
@@ -245,6 +245,16 @@ export function createTmdbClient({ token, key }) {
       ]);
       const movie = details && toMovie(details, kind, config?.images, new Map());
       return movie ? { ...movie, tmdbId: id } : null;
+    },
+    async providers(id) {
+      const match = id.match(remoteId);
+      if (!enabled || !match) return undefined;
+      const [, kind, externalId] = match;
+      const [data, config] = await Promise.all([
+        request(`/${kind}/${externalId}/watch/providers`, {}, day),
+        configuration(),
+      ]);
+      return watchAvailability(data?.results, config?.images);
     },
     async season(id, number) {
       const match = id.match(remoteId);
